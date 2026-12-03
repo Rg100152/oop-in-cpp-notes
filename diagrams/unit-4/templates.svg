@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <text x="400" y="40" text-anchor="middle" font-family="Verdana" font-size="22" font-weight="bold" fill="#2563eb">Templates: Generic → Specific</text>
+  <rect x="280" y="70" width="240" height="60" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+  <text x="400" y="95" text-anchor="middle" font-family="Verdana" font-size="14" font-weight="bold" fill="#92400e">Generic Template T</text>
+  <text x="400" y="115" text-anchor="middle" font-family="Verdana" font-size="12" fill="#6b7280">template &lt;class T&gt;</text>
+  <line x1="400" y1="130" x2="200" y2="190" stroke="#6b7280" stroke-width="2"/>
+  <line x1="400" y1="130" x2="400" y2="190" stroke="#6b7280" stroke-width="2"/>
+  <line x1="400" y1="130" x2="600" y2="190" stroke="#6b7280" stroke-width="2"/>
+  <rect x="120" y="190" width="160" height="60" rx="8" fill="#eef2ff" stroke="#2563eb"/>
+  <text x="200" y="215" text-anchor="middle" font-family="Verdana" font-size="13" font-weight="bold" fill="#1e40af">Stack&lt;int&gt;</text>
+  <text x="200" y="235" text-anchor="middle" font-family="Verdana" font-size="11" fill="#6b7280">int instantiation</text>
+  <rect x="320" y="190" width="160" height="60" rx="8" fill="#eef2ff" stroke="#2563eb"/>
+  <text x="400" y="215" text-anchor="middle" font-family="Verdana" font-size="13" font-weight="bold" fill="#1e40af">Stack&lt;char&gt;</text>
+  <text x="400" y="235" text-anchor="middle" font-family="Verdana" font-size="11" fill="#6b7280">char instantiation</text>
+  <rect x="520" y="190" width="160" height="60" rx="8" fill="#eef2ff" stroke="#2563eb"/>
+  <text x="600" y="215" text-anchor="middle" font-family="Verdana" font-size="13" font-weight="bold" fill="#1e40af">Stack&lt;double&gt;</text>
+  <text x="600" y="235" text-anchor="middle" font-family="Verdana" font-size="11" fill="#6b7280">double instantiation</text>
+  <text x="400" y="310" text-anchor="middle" font-family="Verdana" font-size="13" fill="#6b7280">Compiler generates type-specific code at compile time</text>
+  <text x="400" y="330" text-anchor="middle" font-family="Verdana" font-size="13" fill="#6b7280">Function templates: swap, max, print</text>
+  <text x="400" y="350" text-anchor="middle" font-family="Verdana" font-size="13" fill="#6b7280">Class templates: Stack&lt;T&gt;, Pair&lt;T1,T2&gt;</text>
+  <text x="400" y="460" text-anchor="middle" font-family="Verdana" font-size="12" fill="#6b7280">Fig: A single generic template produces type-specific code.</text>
+</svg>

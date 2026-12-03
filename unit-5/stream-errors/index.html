@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stream Errors — OOP Notes</title>
+  <meta name="description" content="Stream errors in C++." />
+  <link rel="stylesheet" href="../../css/styles.css" />
+  <script defer src="../../js/main.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <a class="logo" href="../../index.html"><img src="../../assets/images/logo.jpg" alt="logo" width="32" height="32" style="border-radius:8px;" /> OOP in C++ <span>Notes</span></a>
+      <div class="header-actions">
+        <div class="search-box"><span>🔍</span><input type="search" placeholder="Search…" aria-label="Search" /></div>
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+      </div>
+    </header>
+    <div class="layout">
+      <aside class="sidebar">
+        <h4>Navigation</h4>
+        <a href="../../index.html">🏠 Home</a>
+        <div class="unit">UNIT 5 — Streams, Files &amp; Exceptions</div><h4>Topics</h4>
+        <a href="../exception-handling/index.html">5.1 Exception Handling</a>
+        <a href="../stream-hierarchy/index.html">5.2 Stream Class Hierarchy</a>
+        <a href="../stream-classes/index.html">5.3 Stream Classes</a>
+        <a class="active" href="../stream-errors/index.html">5.4 Stream Errors</a>
+        <a href="../disk-file-io/index.html">5.5 Disk File I/O</a>
+        <a href="../file-pointers/index.html">5.6 File Pointers</a>
+        <a href="../file-error-handling/index.html">5.7 Error Handling in File I/O</a>
+        <a href="../multiple-catch/index.html">5.8 Multiple Catch</a>
+        <div class="unit">LAB (NBC351)</div><h4>Programs</h4>
+        <a href="../../lab/index.html">Lab Index</a>
+
+      </aside>
+      <main class="content">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a> › <a href="../index.html">Unit 5</a> › 5.4 Stream Errors</nav>
+        <h1>Stream Errors</h1>
+        <div class="meta"><span class="badge">Unit 5 · Topic 5.4</span><span>⏱ 8 min read</span><span>❓ 5 MCQs</span></div>
+        <h2 id="introduction">Introduction</h2>
+        <p>Streams have state flags: goodbit, eofbit, failbit, badbit. Use rdstate/clear/good/fail/eof/bad.</p>
+        <h2 id="definition">Definition</h2>
+        <div class="box-highlight"><strong>Stream States:</strong> goodbit, eofbit, failbit, badbit.</div>
+        <h2 id="code-example">C++ Code Example</h2>
+        <div class="code-block"><button class="copy-btn">Copy</button><pre><code>#include <iostream>
+#include <fstream>
+using namespace std;
+int main(){
+    ifstream f("x.txt");
+    if(!f){ cout<<"open failed"; }
+    if(f.eof()) cout<<"eof";
+    f.clear();
+}</code></pre></div>
+        <h2 id="questions">Important Questions</h2>
+        <h3>Short Questions</h3>
+        <ol><li>Name stream state flags.</li><li>What is failbit?</li><li>What is badbit?</li><li>How to check errors?</li></ol>
+        <h3>Long Questions</h3>
+        <ol><li>Explain stream error states.</li><li>Discuss clear() and rdstate().</li></ol>
+        <h2 id="mcq">MCQ Practice</h2>
+        <div class="mcq"><p class="mcq-q">1. good() returns true when:</p><ul class="mcq-opt">
+        <li data-correct="true">No errors</li>
+        <li data-correct="false">EOF</li>
+        <li data-correct="false">Failure</li>
+        <li data-correct="false">Bad</li>
+</ul><div class="mcq-answer">Answer: <strong>No errors</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">2. eof() true when:</p><ul class="mcq-opt">
+        <li data-correct="true">End of file</li>
+        <li data-correct="false">Failure</li>
+        <li data-correct="false">Bad</li>
+        <li data-correct="false">Good</li>
+</ul><div class="mcq-answer">Answer: <strong>End of file</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">3. fail() true when:</p><ul class="mcq-opt">
+        <li data-correct="true">Logical failure</li>
+        <li data-correct="false">EOF</li>
+        <li data-correct="false">Bad only</li>
+        <li data-correct="false">Good</li>
+</ul><div class="mcq-answer">Answer: <strong>Logical failure</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">4. bad() true when:</p><ul class="mcq-opt">
+        <li data-correct="true">Stream corrupted</li>
+        <li data-correct="false">EOF</li>
+        <li data-correct="false">Logical fail</li>
+        <li data-correct="false">Good</li>
+</ul><div class="mcq-answer">Answer: <strong>Stream corrupted</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">5. clear() resets:</p><ul class="mcq-opt">
+        <li data-correct="true">Error flags</li>
+        <li data-correct="false">Data</li>
+        <li data-correct="false">File pointer</li>
+        <li data-correct="false">Nothing</li>
+</ul><div class="mcq-answer">Answer: <strong>Error flags</strong>.</div></div>
+
+        <h2 id="revision">Quick Revision</h2>
+        <div class="box-success"><ul><li>Flags: good/eof/fail/bad.</li><li>Use clear() to reset.</li></ul></div>
+        <div class="page-nav">
+          <a href="../stream-classes/index.html"><span class="label">← Previous</span><span class="title">Stream Classes</span></a>
+          <a href="../disk-file-io/index.html"><span class="label">Next →</span><span class="title">Disk File I/O</span></a>
+        </div>
+      </main>
+      <aside class="toc"><h4>On this page</h4><ul>
+        <li><a href="#introduction">Introduction</a></li>
+        <li><a href="#definition">Definition</a></li>
+        <li><a href="#code-example">Code Example</a></li>
+        <li><a href="#questions">Important Questions</a></li>
+        <li><a href="#mcq">MCQ Practice</a></li>
+        <li><a href="#revision">Quick Revision</a></li>
+      </ul></aside>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OOP Basics in C++ — OOP Notes</title>
+  <meta name="description" content="Introduction to Object-Oriented Programming in C++: paradigms, pillars, POP vs OOP, code example and MCQs." />
+  <link rel="stylesheet" href="../../css/styles.css" />
+  <script defer src="../../js/main.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <a class="logo" href="../../index.html"><img src="../../assets/images/logo.jpg" alt="logo" width="32" height="32" style="border-radius:8px;" /> OOP in C++ <span>Notes</span></a>
+      <div class="header-actions">
+        <div class="search-box"><span>🔍</span><input type="search" placeholder="Search…" aria-label="Search" /></div>
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+      </div>
+    </header>
+    <div class="layout">
+      <aside class="sidebar">
+        <h4>Navigation</h4>
+        <a href="../../index.html">🏠 Home</a>
+        <div class="unit">UNIT 1 — Introduction</div><h4>Topics</h4>
+        <a class="active" href="index.html">1.1 Introducing OOP Approach</a>
+        <a href="#">1.2 Relating OOP Paradigms</a>
+        <a href="#">1.3 Basic Concepts of OOP</a>
+        <a href="#">1.4 Review of C Programming</a>
+        <a href="#">1.5 C vs C++</a>
+        <a href="#">1.6 C++ I/O (cin, cout)</a>
+        <a href="#">1.7 Dynamic Memory</a>
+        <a href="#">1.8 Operators in C++</a>
+        <div class="unit">UNIT 2 — Classes &amp; Objects</div><h4>Topics</h4>
+        <a href="../../unit-2/encapsulation/index.html">2.1 Encapsulation</a>
+        <a href="#">2.2-2.12 (see Unit 2)</a>
+        <div class="unit">UNIT 3 — Inheritance &amp; Polymorphism</div><h4>Topics</h4>
+        <a href="../../unit-3/inheritance/index.html">3.1 Inheritance</a>
+        <a href="../../unit-3/polymorphism/index.html">3.2 Polymorphism</a>
+        <a href="#">3.3-3.6 (see Unit 3)</a>
+        <div class="unit">UNIT 4 — Generic Programming</div><h4>Topics</h4>
+        <a href="../../unit-4/templates/index.html">4.1 Templates</a>
+        <a href="#">4.2-4.7 (see Unit 4)</a>
+        <div class="unit">UNIT 5 — Streams, Files &amp; Exceptions</div><h4>Topics</h4>
+        <a href="../../unit-5/exception-handling/index.html">5.1 Exception Handling</a>
+        <a href="#">5.2-5.8 (see Unit 5)</a>
+        <div class="unit">LAB (NBC351)</div><h4>Programs</h4>
+        <a href="../../lab/index.html">Lab Index</a>
+        <a href="../../lab/program-01/index.html">P1. Functions</a>
+      </aside>
+      <main class="content">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a> › <a href="../index.html">Unit 1</a> › OOP Basics</nav>
+        <h1>Introduction to OOP in C++</h1>
+        <div class="meta"><span class="badge">Unit 1 · Topic 1.1</span><span>⏱ 10 min read</span><span>📊 1 diagram</span><span>❓ 5 MCQs</span></div>
+        <h2 id="introduction">Introduction</h2>
+        <p>Object-Oriented Programming (OOP) organizes software as a collection of objects that combine data and behavior. C++ supports both procedural (POP) and object-oriented paradigms.</p>
+        <p>OOP focuses on <em>objects</em> rather than procedures, improving modularity, reusability, and maintainability.</p>
+        <h2 id="diagram">The Four Pillars</h2>
+        <div class="diagram-card">
+          <img src="../../diagrams/unit-1/oop-pillars.svg" alt="Four pillars of OOP: encapsulation, abstraction, inheritance, polymorphism" width="800" height="500" />
+          <p class="diagram-caption">Fig 1.1 — The four pillars of Object-Oriented Programming.</p>
+        </div>
+        <h2 id="pop-vs-oop">POP vs OOP</h2>
+        <div class="grid-2">
+          <div class="adv-card"><h4>Procedural (POP)</h4><ul><li>Emphasis on functions/procedures</li><li>Top-down approach</li><li>Global data sharing</li><li>Less data hiding</li></ul></div>
+          <div class="adv-card"><h4>Object-Oriented (OOP)</h4><ul><li>Emphasis on objects</li><li>Bottom-up approach</li><li>Data hiding/encapsulation</li><li>Reusability via inheritance</li></ul></div>
+        </div>
+        <h2 id="definition">Definition</h2>
+        <div class="box-highlight"><strong>OOP:</strong> A paradigm that models software as interacting objects, each bundling data and the methods operating on it.</div>
+        <h2 id="code-example">C++ Code Example</h2>
+        <div class="code-block"><button class="copy-btn">Copy</button><pre><code>#include &lt;iostream&gt;
+using namespace std;
+class Student {
+    string name;
+    int age;
+public:
+    void set(string n, int a){ name=n; age=a; }
+    void show(){ cout&lt;&lt;name&lt;&lt;" "&lt;&lt;age&lt;&lt;endl; }
+};
+int main(){
+    Student s; s.set("Ravi",20); s.show();
+    return 0;
+}</code></pre></div>
+        <h2 id="questions">Important Questions</h2>
+        <h3>Short Questions</h3>
+        <ol>
+          <li>Define OOP.</li>
+          <li>List the four pillars of OOP.</li>
+          <li>Difference between POP and OOP?</li>
+          <li>What is an object?</li>
+        </ol>
+        <h3>Long Questions</h3>
+        <ol>
+          <li>Explain OOP features with examples.</li>
+          <li>Compare procedural and object-oriented programming.</li>
+        </ol>
+        <h2 id="mcq">MCQ Practice</h2>
+        <div class="mcq"><p class="mcq-q">1. OOP stands for:</p><ul class="mcq-opt"><li data-correct="true">Object-Oriented Programming</li><li data-correct="false">Object-Only Programming</li><li data-correct="false">Ordered Object Programming</li><li data-correct="false">Open Object Programming</li></ul><div class="mcq-answer">Answer: <strong>Object-Oriented Programming</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">2. Which is NOT a pillar of OOP?</p><ul class="mcq-opt"><li data-correct="false">Encapsulation</li><li data-correct="false">Inheritance</li><li data-correct="false">Polymorphism</li><li data-correct="true">Compilation</li></ul><div class="mcq-answer">Answer: <strong>Compilation</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">3. POP follows which approach?</p><ul class="mcq-opt"><li data-correct="true">Top-down</li><li data-correct="false">Bottom-up</li><li data-correct="false">Object-first</li><li data-correct="false">None</li></ul><div class="mcq-answer">Answer: <strong>top-down</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">4. C++ was developed by:</p><ul class="mcq-opt"><li data-correct="true">Bjarne Stroustrup</li><li data-correct="false">Dennis Ritchie</li><li data-correct="false">James Gosling</li><li data-correct="false">Guido van Rossum</li></ul><div class="mcq-answer">Answer: <strong>Bjarne Stroustrup</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">5. An object is:</p><ul class="mcq-opt"><li data-correct="true">An instance of a class</li><li data-correct="false">A function</li><li data-correct="false">A variable type</li><li data-correct="false">A keyword</li></ul><div class="mcq-answer">Answer: <strong>an instance of a class</strong>.</div></div>
+        <h2 id="revision">Quick Revision</h2>
+        <div class="box-success"><ul>
+          <li>OOP = objects bundling data + behavior.</li>
+          <li>Pillars: encapsulation, abstraction, inheritance, polymorphism.</li>
+          <li>POP: top-down, functions; OOP: bottom-up, objects.</li>
+          <li>C++ supports both paradigms.</li>
+        </ul></div>
+        <div class="page-nav">
+          <a href="../../index.html"><span class="label">← Previous</span><span class="title">Home</span></a>
+          <a href="../../unit-2/encapsulation/index.html"><span class="label">Next →</span><span class="title">Encapsulation</span></a>
+        </div>
+      </main>
+      <aside class="toc"><h4>On this page</h4><ul>
+        <li><a href="#introduction">Introduction</a></li>
+        <li><a href="#diagram">Diagram</a></li>
+        <li><a href="#pop-vs-oop">POP vs OOP</a></li>
+        <li><a href="#definition">Definition</a></li>
+        <li><a href="#code-example">Code Example</a></li>
+        <li><a href="#questions">Important Questions</a></li>
+        <li><a href="#mcq">MCQ Practice</a></li>
+        <li><a href="#revision">Quick Revision</a></li>
+      </ul></aside>
+    </div>
+  </div>
+</body>
+</html>

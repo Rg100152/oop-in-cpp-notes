@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Polymorphism in C++ — OOP Notes</title>
+  <meta name="description" content="Polymorphism in C++: compile-time and run-time, overloading, overriding, virtual functions, MCQs." />
+  <link rel="stylesheet" href="../../css/styles.css" />
+  <script defer src="../../js/main.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <a class="logo" href="../../index.html"><img src="../../assets/images/logo.jpg" alt="logo" width="32" height="32" style="border-radius:8px;" /> OOP in C++ <span>Notes</span></a>
+      <div class="header-actions">
+        <div class="search-box"><span>🔍</span><input type="search" placeholder="Search…" aria-label="Search" /></div>
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+      </div>
+    </header>
+    <div class="layout">
+      <aside class="sidebar">
+        <h4>Navigation</h4>
+        <a href="../../index.html">🏠 Home</a>
+        <div class="unit">UNIT 1 — Introduction</div><h4>Topics</h4>
+        <a href="../../unit-1/oop-basics/index.html">1.1 Introducing OOP Approach</a>
+        <a href="#">1.2-1.8 (see Unit 1)</a>
+        <div class="unit">UNIT 2 — Classes &amp; Objects</div><h4>Topics</h4>
+        <a href="../../unit-2/encapsulation/index.html">2.1 Encapsulation</a>
+        <a href="#">2.2-2.12 (see Unit 2)</a>
+        <div class="unit">UNIT 3 — Inheritance &amp; Polymorphism</div><h4>Topics</h4>
+        <a href="../../unit-3/inheritance/index.html">3.1 Inheritance</a>
+        <a class="active" href="index.html">3.2 Polymorphism</a>
+        <a href="#">3.3 Derivation Modes</a>
+        <a href="#">3.4 Aggregation &amp; Composition</a>
+        <a href="#">3.5 Operator Overloading</a>
+        <a href="#">3.6 Parametric Polymorphism</a>
+        <div class="unit">UNIT 4 — Generic Programming</div><h4>Topics</h4>
+        <a href="../../unit-4/templates/index.html">4.1 Templates</a>
+        <a href="#">4.2-4.7 (see Unit 4)</a>
+        <div class="unit">UNIT 5 — Streams, Files &amp; Exceptions</div><h4>Topics</h4>
+        <a href="../../unit-5/exception-handling/index.html">5.1 Exception Handling</a>
+        <a href="#">5.2-5.8 (see Unit 5)</a>
+        <div class="unit">LAB (NBC351)</div><h4>Programs</h4>
+        <a href="../../lab/index.html">Lab Index</a>
+        <a href="../../lab/program-01/index.html">P1. Functions</a>
+      </aside>
+      <main class="content">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a> › <a href="../index.html">Unit 3</a> › Polymorphism</nav>
+        <h1>Polymorphism in C++</h1>
+        <div class="meta"><span class="badge">Unit 3 · Topic 3.2</span><span>⏱ 12 min read</span><span>📊 2 diagrams</span><span>❓ 5 MCQs</span></div>
+        <h2 id="introduction">Introduction</h2>
+        <p>Polymorphism means "many forms". It allows a single interface (function/operator) to behave differently based on the type of data or object it operates on.</p>
+        <p>Two broad categories: <strong>compile-time</strong> (static binding) and <strong>run-time</strong> (dynamic binding via virtual functions).</p>
+        <h2 id="diagram">Classification Diagram</h2>
+        <div class="diagram-card">
+          <img src="../../diagrams/unit-3/polymorphism-tree.svg" alt="Polymorphism classification tree: compile-time (function/operator overloading) and run-time (virtual functions/overriding)" width="800" height="500" />
+          <p class="diagram-caption">Fig 3.3 — Polymorphism splits into compile-time and run-time techniques.</p>
+        </div>
+        <h2 id="definition">Definition</h2>
+        <div class="box-highlight"><strong>Polymorphism:</strong> The ability of a function, operator or object to take multiple forms depending on context/type.</div>
+        <h2 id="compile-time">Compile-Time Polymorphism</h2>
+        <p>Achieved through <strong>function overloading</strong> and <strong>operator overloading</strong>. Resolved by the compiler.</p>
+        <div class="code-block"><button class="copy-btn">Copy</button><pre><code>int add(int a, int b) { return a+b; }
+double add(double a, double b) { return a+b; }
+// compiler picks based on argument types</code></pre></div>
+        <h2 id="run-time">Run-Time Polymorphism</h2>
+        <p>Achieved through <strong>virtual functions</strong> and <strong>function overriding</strong>. Resolved at runtime via vtable.</p>
+        <div class="code-block"><button class="copy-btn">Copy</button><pre><code>class Base { public: virtual void show(){ cout<<"Base\n"; } };
+class Derived : public Base { public: void show(){ cout<<"Derived\n"; } };
+int main(){ Base* p=new Derived(); p->show(); /* Derived */ }</code></pre></div>
+        <h2 id="mermaid">UML View</h2>
+        <div class="mermaid">
+classDiagram
+    Base <|-- Derived
+    Base : +virtual show()
+    Derived : +show()
+        </div>
+        <p class="diagram-caption">Fig 3.4 — Derived overrides virtual show() of Base.</p>
+        <h2 id="questions">Important Questions</h2>
+        <h3>Short Questions</h3>
+        <ol>
+          <li>Define polymorphism.</li>
+          <li>Difference between compile-time and run-time polymorphism?</li>
+          <li>What is function overloading?</li>
+          <li>What is a virtual function?</li>
+        </ol>
+        <h3>Long Questions</h3>
+        <ol>
+          <li>Explain run-time polymorphism with a C++ example.</li>
+          <li>Compare static and dynamic binding.</li>
+        </ol>
+        <h2 id="mcq">MCQ Practice</h2>
+        <div class="mcq"><p class="mcq-q">1. Which of these gives run-time polymorphism?</p><ul class="mcq-opt"><li data-correct="false">Function overloading</li><li data-correct="true">Virtual functions</li><li data-correct="false">Operator overloading</li><li data-correct="false">Templates</li></ul><div class="mcq-answer">Answer: <strong>virtual functions</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">2. Compile-time polymorphism is also called:</p><ul class="mcq-opt"><li data-correct="true">Static binding</li><li data-correct="false">Dynamic binding</li><li data-correct="false">Late binding</li><li data-correct="false">Runtime binding</li></ul><div class="mcq-answer">Answer: <strong>static binding</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">3. Virtual functions are resolved at:</p><ul class="mcq-opt"><li data-correct="false">Compile time</li><li data-correct="true">Run time</li><li data-correct="false">Link time</li><li data-correct="false">Never</li></ul><div class="mcq-answer">Answer: <strong>run time</strong> via vtable.</div></div>
+        <div class="mcq"><p class="mcq-q">4. Function overloading is based on:</p><ul class="mcq-opt"><li data-correct="false">Return type only</li><li data-correct="true">Number/type of parameters</li><li data-correct="false">Function name</li><li data-correct="false">Access specifier</li></ul><div class="mcq-answer">Answer: <strong>number/type of parameters</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">5. Which keyword enables run-time polymorphism?</p><ul class="mcq-opt"><li data-correct="false">override</li><li data-correct="true">virtual</li><li data-correct="false">static</li><li data-correct="false">inline</li></ul><div class="mcq-answer">Answer: <strong>virtual</strong>.</div></div>
+        <h2 id="revision">Quick Revision</h2>
+        <div class="box-success"><ul>
+          <li>Polymorphism = many forms.</li>
+          <li>Compile-time: overloading (static binding).</li>
+          <li>Run-time: virtual functions/overriding (dynamic binding).</li>
+          <li>Virtual uses vtable for dispatch.</li>
+        </ul></div>
+        <div class="page-nav">
+          <a href="../../unit-3/inheritance/index.html"><span class="label">← Previous</span><span class="title">Inheritance</span></a>
+          <a href="../../unit-4/templates/index.html"><span class="label">Next →</span><span class="title">Templates</span></a>
+        </div>
+      </main>
+      <aside class="toc"><h4>On this page</h4><ul>
+        <li><a href="#introduction">Introduction</a></li>
+        <li><a href="#diagram">Diagram</a></li>
+        <li><a href="#definition">Definition</a></li>
+        <li><a href="#compile-time">Compile-Time</a></li>
+        <li><a href="#run-time">Run-Time</a></li>
+        <li><a href="#mermaid">UML View</a></li>
+        <li><a href="#questions">Important Questions</a></li>
+        <li><a href="#mcq">MCQ Practice</a></li>
+        <li><a href="#revision">Quick Revision</a></li>
+      </ul></aside>
+    </div>
+  </div>
+  <script>if(window.mermaid){mermaid.initialize({startOnLoad:true,theme:'default'});}</script>
+</body>
+</html>

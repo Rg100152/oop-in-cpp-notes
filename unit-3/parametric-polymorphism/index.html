@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"/><title>Parametric Polymorphism</title><link rel="stylesheet" href="../../css/styles.css"/><script defer src="../../js/main.js"></script></head><body>
+<div class="app"><header class="header"><a class="logo" href="../../index.html">OOP in C++ Notes</a></header>
+<main class="content">
+<nav class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../index.html">Unit 3</a> › Parametric Polymorphism</nav>
+<h1>Parametric Polymorphism</h1>
+<div class="meta"><span class="badge">Unit 3 · Topic 3.6</span></div>
+<h2 id="introduction">Introduction</h2><p>Parametric polymorphism allows functions/classes to be parameterized by type, implemented in C++ via templates.</p>
+<h2 id="definition">Definition</h2><div class="box-highlight"><strong>Parametric polymorphism:</strong> code written generically, instantiated for specific types at compile time.</div>
+<h2 id="code-example">Code Example</h2><div class="code-block"><pre><code>template &lt;class T&gt;
+T maxVal(T a, T b){ return a>b?a:b; }
+int main(){ cout&lt;&lt;maxVal(3,7)&lt;&lt;endl; cout&lt;&lt;maxVal(3.5,2.1)&lt;&lt;endl; }</code></pre></div>
+<h2 id="mcq">MCQ Practice</h2>
+<div class="mcq"><p class="mcq-q">1. Parametric polymorphism is implemented via:</p><ul class="mcq-opt"><li data-correct="true">Templates</li><li data-correct="false">Virtual functions</li><li data-correct="false">Inheritance</li><li data-correct="false">Overloading</li></ul><div class="mcq-answer">Answer: <strong>templates</strong>.</div></div>
+<div class="mcq"><p class="mcq-q">2. Resolution occurs at:</p><ul class="mcq-opt"><li data-correct="true">Compile time</li><li data-correct="false">Run time</li><li data-correct="false">Link time</li><li data-correct="false">Never</li></ul><div class="mcq-answer">Answer: <strong>compile time</strong>.</div></div>
+<div class="mcq"><p class="mcq-q">3. It is also called:</p><ul class="mcq-opt"><li data-correct="true">Generic programming</li><li data-correct="false">Dynamic binding</li><li data-correct="false">Static binding only</li><li data-correct="false">None</li></ul><div class="mcq-answer">Answer: <strong>generic programming</strong>.</div></div>
+<div class="mcq"><p class="mcq-q">4. Templates support:</p><ul class="mcq-opt"><li data-correct="true">Multiple type params</li><li data-correct="false">Only one type</li><li data-correct="false">Only int</li><li data-correct="false">None</li></ul><div class="mcq-answer">Answer: <strong>multiple</strong>.</div></div>
+<div class="mcq"><p class="mcq-q">5. STL is based on:</p><ul class="mcq-opt"><li data-correct="true">Templates</li><li data-correct="false">Inheritance</li><li data-correct="false">Virtual functions</li><li data-correct="false">None</li></ul><div class="mcq-answer">Answer: <strong>templates</strong>.</div></div>
+<h2 id="revision">Quick Revision</h2>
+<div class="box-success"><ul><li>Parametric polymorphism = templates.</li><li>Compile-time instantiation.</li><li>Generic programming.</li></ul></div>
+<div class="page-nav"><a href="../operator-overloading/index.html"><span class="label">← Previous</span><span class="title">Operator Overloading</span></a><a href="../../unit-4/templates/index.html"><span class="label">Next →</span><span class="title">Templates</span></a></div>
+</main></div></body></html>

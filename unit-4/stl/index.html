@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Standard Template Library — OOP Notes</title>
+  <meta name="description" content="STL overview." />
+  <link rel="stylesheet" href="../../css/styles.css" />
+  <script defer src="../../js/main.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <a class="logo" href="../../index.html"><img src="../../assets/images/logo.jpg" alt="logo" width="32" height="32" style="border-radius:8px;" /> OOP in C++ <span>Notes</span></a>
+      <div class="header-actions">
+        <div class="search-box"><span>🔍</span><input type="search" placeholder="Search…" aria-label="Search" /></div>
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+      </div>
+    </header>
+    <div class="layout">
+      <aside class="sidebar">
+        <h4>Navigation</h4>
+        <a href="../../index.html">🏠 Home</a>
+        <div class="unit">UNIT 4 — Generic Programming</div><h4>Topics</h4>
+        <a href="../templates/index.html">4.1 Templates</a>
+        <a href="../class-templates/index.html">4.2 Class Templates</a>
+        <a href="../multi-param-class/index.html">4.3 Multi-Param Class Templates</a>
+        <a href="../template-functions/index.html">4.4 Template Functions</a>
+        <a href="../multi-param-fn/index.html">4.5 Multi-Param Function Templates</a>
+        <a href="../overloading-templates/index.html">4.6 Overloading of Template Functions</a>
+        <a class="active" href="../stl/index.html">4.7 Standard Template Library</a>
+        <div class="unit">LAB (NBC351)</div><h4>Programs</h4>
+        <a href="../../lab/index.html">Lab Index</a>
+
+      </aside>
+      <main class="content">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a> › <a href="../index.html">Unit 4</a> › 4.7 Standard Template Library</nav>
+        <h1>Standard Template Library</h1>
+        <div class="meta"><span class="badge">Unit 4 · Topic 4.7</span><span>⏱ 8 min read</span><span>❓ 5 MCQs</span></div>
+        <h2 id="introduction">Introduction</h2>
+        <p>STL provides containers, iterators, and algorithms built on templates.</p>
+        <h2 id="definition">Definition</h2>
+        <div class="box-highlight"><strong>STL:</strong> Standard Template Library (containers, iterators, algorithms).</div>
+        <h2 id="code-example">C++ Code Example</h2>
+        <div class="code-block"><button class="copy-btn">Copy</button><pre><code>#include <vector>
+#include <algorithm>
+#include <iostream>
+using namespace std;
+int main(){
+    vector<int> v={3,1,2};
+    sort(v.begin(),v.end());
+    for(int x:v) cout<<x<<" ";
+}</code></pre></div>
+        <h2 id="questions">Important Questions</h2>
+        <h3>Short Questions</h3>
+        <ol><li>What is STL?</li><li>Components of STL?</li><li>Name containers.</li><li>Name algorithms.</li></ol>
+        <h3>Long Questions</h3>
+        <ol><li>Explain STL components.</li><li>Discuss vector and sort.</li></ol>
+        <h2 id="mcq">MCQ Practice</h2>
+        <div class="mcq"><p class="mcq-q">1. STL stands for:</p><ul class="mcq-opt">
+        <li data-correct="true">Standard Template Library</li>
+        <li data-correct="false">Standard Type Library</li>
+        <li data-correct="false">Simple Template Library</li>
+        <li data-correct="false">System Template Library</li>
+</ul><div class="mcq-answer">Answer: <strong>Standard Template Library</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">2. STL components:</p><ul class="mcq-opt">
+        <li data-correct="true">Containers, iterators, algorithms</li>
+        <li data-correct="false">Only classes</li>
+        <li data-correct="false">Only functions</li>
+        <li data-correct="false">None</li>
+</ul><div class="mcq-answer">Answer: <strong>Containers, iterators, algorithms</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">3. vector is a:</p><ul class="mcq-opt">
+        <li data-correct="true">Container</li>
+        <li data-correct="false">Algorithm</li>
+        <li data-correct="false">Iterator</li>
+        <li data-correct="false">None</li>
+</ul><div class="mcq-answer">Answer: <strong>Container</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">4. sort is an:</p><ul class="mcq-opt">
+        <li data-correct="true">Algorithm</li>
+        <li data-correct="false">Container</li>
+        <li data-correct="false">Iterator</li>
+        <li data-correct="false">None</li>
+</ul><div class="mcq-answer">Answer: <strong>Algorithm</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">5. STL is based on:</p><ul class="mcq-opt">
+        <li data-correct="true">Templates</li>
+        <li data-correct="false">Inheritance</li>
+        <li data-correct="false">Virtual functions</li>
+        <li data-correct="false">None</li>
+</ul><div class="mcq-answer">Answer: <strong>Templates</strong>.</div></div>
+
+        <h2 id="revision">Quick Revision</h2>
+        <div class="box-success"><ul><li>STL = containers + iterators + algorithms.</li><li>Built on templates.</li></ul></div>
+        <div class="page-nav">
+          <a href="../overloading-templates/index.html"><span class="label">← Previous</span><span class="title">Overloading of Template Functions</span></a>
+          <a href="../../unit-5/exception-handling/index.html"><span class="label">Next →</span><span class="title">Exception Handling</span></a>
+        </div>
+      </main>
+      <aside class="toc"><h4>On this page</h4><ul>
+        <li><a href="#introduction">Introduction</a></li>
+        <li><a href="#definition">Definition</a></li>
+        <li><a href="#code-example">Code Example</a></li>
+        <li><a href="#questions">Important Questions</a></li>
+        <li><a href="#mcq">MCQ Practice</a></li>
+        <li><a href="#revision">Quick Revision</a></li>
+      </ul></aside>
+    </div>
+  </div>
+</body>
+</html>

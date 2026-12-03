@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Templates in C++ — OOP Notes</title>
+  <meta name="description" content="C++ Templates: function templates, class templates, generic programming, STL overview with code and MCQs." />
+  <link rel="stylesheet" href="../../css/styles.css" />
+  <script defer src="../../js/main.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <a class="logo" href="../../index.html"><img src="../../assets/images/logo.jpg" alt="logo" width="32" height="32" style="border-radius:8px;" /> OOP in C++ <span>Notes</span></a>
+      <div class="header-actions">
+        <div class="search-box"><span>🔍</span><input type="search" placeholder="Search…" aria-label="Search" /></div>
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+      </div>
+    </header>
+    <div class="layout">
+      <aside class="sidebar">
+        <h4>Navigation</h4>
+        <a href="../../index.html">🏠 Home</a>
+        <div class="unit">UNIT 1 — Introduction</div><h4>Topics</h4>
+        <a href="../../unit-1/oop-basics/index.html">1.1 Introducing OOP Approach</a>
+        <a href="#">1.2-1.8 (see Unit 1)</a>
+        <div class="unit">UNIT 2 — Classes &amp; Objects</div><h4>Topics</h4>
+        <a href="../../unit-2/encapsulation/index.html">2.1 Encapsulation</a>
+        <a href="#">2.2-2.12 (see Unit 2)</a>
+        <div class="unit">UNIT 3 — Inheritance &amp; Polymorphism</div><h4>Topics</h4>
+        <a href="../../unit-3/inheritance/index.html">3.1 Inheritance</a>
+        <a href="../../unit-3/polymorphism/index.html">3.2 Polymorphism</a>
+        <a href="#">3.3-3.6 (see Unit 3)</a>
+        <div class="unit">UNIT 4 — Generic Programming</div><h4>Topics</h4>
+        <a class="active" href="index.html">4.1 Templates</a>
+        <a href="#">4.2 Class Templates</a>
+        <a href="#">4.3 Multi-Param Class Templates</a>
+        <a href="#">4.4 Template Functions</a>
+        <a href="#">4.5 Multi-Param Function Templates</a>
+        <a href="#">4.6 Overloading of Template Functions</a>
+        <a href="#">4.7 Standard Template Library</a>
+        <div class="unit">UNIT 5 — Streams, Files &amp; Exceptions</div><h4>Topics</h4>
+        <a href="../../unit-5/exception-handling/index.html">5.1 Exception Handling</a>
+        <a href="#">5.2-5.8 (see Unit 5)</a>
+        <div class="unit">LAB (NBC351)</div><h4>Programs</h4>
+        <a href="../../lab/index.html">Lab Index</a>
+        <a href="../../lab/program-01/index.html">P1. Functions</a>
+      </aside>
+      <main class="content">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a> › <a href="../index.html">Unit 4</a> › Templates</nav>
+        <h1>Templates in C++</h1>
+        <div class="meta"><span class="badge">Unit 4 · Topic 4.1</span><span>⏱ 10 min read</span><span>📊 1 diagram</span><span>❓ 5 MCQs</span></div>
+        <h2 id="introduction">Introduction</h2>
+        <p>Templates support <strong>generic programming</strong>: write code once that works with many data types. The compiler generates type-specific code at compile time.</p>
+        <p>Two kinds: <strong>function templates</strong> and <strong>class templates</strong>.</p>
+        <h2 id="diagram">Diagram</h2>
+        <div class="diagram-card">
+          <img src="../../diagrams/unit-4/templates.svg" alt="Templates diagram: generic template T produces Stack int char double instantiations" width="800" height="500" />
+          <p class="diagram-caption">Fig 4.1 — A single generic template produces type-specific code.</p>
+        </div>
+        <h2 id="definition">Definition</h2>
+        <div class="box-highlight"><strong>Template:</strong> A blueprint for functions/classes parameterized by type(s), enabling generic, reusable code.</div>
+        <h2 id="function-template">Function Template</h2>
+        <div class="code-block"><button class="copy-btn">Copy</button><pre><code>template &lt;class T&gt;
+T maxVal(T a, T b) { return (a &gt; b) ? a : b; }
+
+int main() {
+    cout &lt;&lt; maxVal(3, 7) &lt;&lt; endl;        // int
+    cout &lt;&lt; maxVal(3.5, 2.1) &lt;&lt; endl;    // double
+}</code></pre></div>
+        <h2 id="class-template">Class Template</h2>
+        <div class="code-block"><button class="copy-btn">Copy</button><pre><code>template &lt;class T&gt;
+class Box {
+    T value;
+public:
+    Box(T v): value(v) {}
+    T get() { return value; }
+};
+int main() { Box&lt;int&gt; b(5); cout &lt;&lt; b.get(); }</code></pre></div>
+        <h2 id="stl">STL Overview</h2>
+        <p>STL provides containers (vector, list, map), iterators, and algorithms (sort, find) built on templates.</p>
+        <h2 id="questions">Important Questions</h2>
+        <h3>Short Questions</h3>
+        <ol>
+          <li>What is a template?</li>
+          <li>Difference between function and class template?</li>
+          <li>What is generic programming?</li>
+          <li>Name three STL containers.</li>
+        </ol>
+        <h3>Long Questions</h3>
+        <ol>
+          <li>Write a function template to swap two values.</li>
+          <li>Explain class template with an example.</li>
+        </ol>
+        <h2 id="mcq">MCQ Practice</h2>
+        <div class="mcq"><p class="mcq-q">1. Keyword to define a template is:</p><ul class="mcq-opt"><li data-correct="true">template</li><li data-correct="false">generic</li><li data-correct="false">typename</li><li data-correct="false">class</li></ul><div class="mcq-answer">Answer: <strong>template</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">2. Templates are resolved at:</p><ul class="mcq-opt"><li data-correct="true">Compile time</li><li data-correct="false">Run time</li><li data-correct="false">Link time</li><li data-correct="false">Never</li></ul><div class="mcq-answer">Answer: <strong>compile time</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">3. A function template can have:</p><ul class="mcq-opt"><li data-correct="false">Only one type parameter</li><li data-correct="true">Multiple type parameters</li><li data-correct="false">No parameters</li><li data-correct="false">Only int types</li></ul><div class="mcq-answer">Answer: <strong>multiple type parameters</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">4. STL stands for:</p><ul class="mcq-opt"><li data-correct="true">Standard Template Library</li><li data-correct="false">Standard Type Library</li><li data-correct="false">Simple Template Library</li><li data-correct="false">System Template Library</li></ul><div class="mcq-answer">Answer: <strong>Standard Template Library</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">5. Which is NOT a template feature?</p><ul class="mcq-opt"><li data-correct="false">Generic programming</li><li data-correct="false">Code reuse</li><li data-correct="true">Runtime polymorphism</li><li data-correct="false">Type safety</li></ul><div class="mcq-answer">Answer: <strong>runtime polymorphism</strong>.</div></div>
+        <h2 id="revision">Quick Revision</h2>
+        <div class="box-success"><ul>
+          <li>Templates = generic code, compile-time.</li>
+          <li>Function templates and class templates.</li>
+          <li>Multiple type params allowed.</li>
+          <li>STL built on templates.</li>
+        </ul></div>
+        <div class="page-nav">
+          <a href="../../unit-3/polymorphism/index.html"><span class="label">← Previous</span><span class="title">Polymorphism</span></a>
+          <a href="../../unit-5/exception-handling/index.html"><span class="label">Next →</span><span class="title">Exception Handling</span></a>
+        </div>
+      </main>
+      <aside class="toc"><h4>On this page</h4><ul>
+        <li><a href="#introduction">Introduction</a></li>
+        <li><a href="#diagram">Diagram</a></li>
+        <li><a href="#definition">Definition</a></li>
+        <li><a href="#function-template">Function Template</a></li>
+        <li><a href="#class-template">Class Template</a></li>
+        <li><a href="#stl">STL</a></li>
+        <li><a href="#questions">Important Questions</a></li>
+        <li><a href="#mcq">MCQ Practice</a></li>
+        <li><a href="#revision">Quick Revision</a></li>
+      </ul></aside>
+    </div>
+  </div>
+</body>
+</html>

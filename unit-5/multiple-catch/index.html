@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Multiple Catch — OOP Notes</title>
+  <meta name="description" content="Multiple catch blocks in C++." />
+  <link rel="stylesheet" href="../../css/styles.css" />
+  <script defer src="../../js/main.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <a class="logo" href="../../index.html"><img src="../../assets/images/logo.jpg" alt="logo" width="32" height="32" style="border-radius:8px;" /> OOP in C++ <span>Notes</span></a>
+      <div class="header-actions">
+        <div class="search-box"><span>🔍</span><input type="search" placeholder="Search…" aria-label="Search" /></div>
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+      </div>
+    </header>
+    <div class="layout">
+      <aside class="sidebar">
+        <h4>Navigation</h4>
+        <a href="../../index.html">🏠 Home</a>
+        <div class="unit">UNIT 5 — Streams, Files &amp; Exceptions</div><h4>Topics</h4>
+        <a href="../exception-handling/index.html">5.1 Exception Handling</a>
+        <a href="../stream-hierarchy/index.html">5.2 Stream Class Hierarchy</a>
+        <a href="../stream-classes/index.html">5.3 Stream Classes</a>
+        <a href="../stream-errors/index.html">5.4 Stream Errors</a>
+        <a href="../disk-file-io/index.html">5.5 Disk File I/O</a>
+        <a href="../file-pointers/index.html">5.6 File Pointers</a>
+        <a href="../file-error-handling/index.html">5.7 Error Handling in File I/O</a>
+        <a class="active" href="../multiple-catch/index.html">5.8 Multiple Catch</a>
+        <div class="unit">LAB (NBC351)</div><h4>Programs</h4>
+        <a href="../../lab/index.html">Lab Index</a>
+
+      </aside>
+      <main class="content">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a> › <a href="../index.html">Unit 5</a> › 5.8 Multiple Catch</nav>
+        <h1>Multiple Catch</h1>
+        <div class="meta"><span class="badge">Unit 5 · Topic 5.8</span><span>⏱ 8 min read</span><span>❓ 5 MCQs</span></div>
+        <h2 id="introduction">Introduction</h2>
+        <p>Multiple catch blocks handle different exception types; catch(...) catches all.</p>
+        <h2 id="definition">Definition</h2>
+        <div class="box-highlight"><strong>Multiple Catch:</strong> separate handlers per type + catch-all.</div>
+        <h2 id="code-example">C++ Code Example</h2>
+        <div class="code-block"><button class="copy-btn">Copy</button><pre><code>try {
+    throw 3.14f;
+} catch (int i){ cout<<"int"; }
+  catch (float f){ cout<<"float"; }
+  catch (...){ cout<<"other"; }</code></pre></div>
+        <h2 id="questions">Important Questions</h2>
+        <h3>Short Questions</h3>
+        <ol><li>Can we have multiple catch?</li><li>Order of catch blocks?</li><li>What is catch(...)?</li><li>Can catch all types?</li></ol>
+        <h3>Long Questions</h3>
+        <ol><li>Explain multiple catch with example.</li><li>Discuss catch-all.</li></ol>
+        <h2 id="mcq">MCQ Practice</h2>
+        <div class="mcq"><p class="mcq-q">1. Multiple catch blocks handle:</p><ul class="mcq-opt">
+        <li data-correct="true">Different types</li>
+        <li data-correct="false">Same type</li>
+        <li data-correct="false">Nothing</li>
+        <li data-correct="false">All as one</li>
+</ul><div class="mcq-answer">Answer: <strong>Different types</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">2. catch(...) catches:</p><ul class="mcq-opt">
+        <li data-correct="true">Any exception</li>
+        <li data-correct="false">Only int</li>
+        <li data-correct="false">Only char</li>
+        <li data-correct="false">Nothing</li>
+</ul><div class="mcq-answer">Answer: <strong>Any exception</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">3. Order should be:</p><ul class="mcq-opt">
+        <li data-correct="true">Specific to general</li>
+        <li data-correct="false">General to specific</li>
+        <li data-correct="false">Any</li>
+        <li data-correct="false">None</li>
+</ul><div class="mcq-answer">Answer: <strong>Specific to general</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">4. catch-all is useful for:</p><ul class="mcq-opt">
+        <li data-correct="true">Unknown exceptions</li>
+        <li data-correct="false">Known types</li>
+        <li data-correct="false">Speed</li>
+        <li data-correct="false">None</li>
+</ul><div class="mcq-answer">Answer: <strong>Unknown exceptions</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">5. Each catch handles:</p><ul class="mcq-opt">
+        <li data-correct="true">One type</li>
+        <li data-correct="false">All types</li>
+        <li data-correct="false">Nothing</li>
+        <li data-correct="false">Files</li>
+</ul><div class="mcq-answer">Answer: <strong>One type</strong>.</div></div>
+
+        <h2 id="revision">Quick Revision</h2>
+        <div class="box-success"><ul><li>Multiple catch per type.</li><li>catch(...) catches all.</li></ul></div>
+        <div class="page-nav">
+          <a href="../file-error-handling/index.html"><span class="label">← Previous</span><span class="title">Error Handling in File I/O</span></a>
+          <a href="../../index.html"><span class="label">Next →</span><span class="title">Home</span></a>
+        </div>
+      </main>
+      <aside class="toc"><h4>On this page</h4><ul>
+        <li><a href="#introduction">Introduction</a></li>
+        <li><a href="#definition">Definition</a></li>
+        <li><a href="#code-example">Code Example</a></li>
+        <li><a href="#questions">Important Questions</a></li>
+        <li><a href="#mcq">MCQ Practice</a></li>
+        <li><a href="#revision">Quick Revision</a></li>
+      </ul></aside>
+    </div>
+  </div>
+</body>
+</html>

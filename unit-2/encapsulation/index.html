@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Encapsulation in C++ — OOP Notes</title>
+  <meta name="description" content="Encapsulation in C++: data hiding, private/public members, accessors, code examples and MCQs." />
+  <link rel="stylesheet" href="../../css/styles.css" />
+  <script defer src="../../js/main.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <a class="logo" href="../../index.html"><img src="../../assets/images/logo.jpg" alt="logo" width="32" height="32" style="border-radius:8px;" /> OOP in C++ <span>Notes</span></a>
+      <div class="header-actions">
+        <div class="search-box"><span>🔍</span><input type="search" placeholder="Search…" aria-label="Search" /></div>
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+      </div>
+    </header>
+    <div class="layout">
+      <aside class="sidebar">
+        <h4>Navigation</h4>
+        <a href="../../index.html">🏠 Home</a>
+        <div class="unit">UNIT 1 — Introduction</div><h4>Topics</h4>
+        <a href="../../unit-1/oop-basics/index.html">1.1 Introducing OOP Approach</a>
+        <a href="#">1.2-1.8 (see Unit 1)</a>
+        <div class="unit">UNIT 2 — Classes &amp; Objects</div><h4>Topics</h4>
+        <a class="active" href="index.html">2.1 Encapsulation</a>
+        <a href="#">2.2 Information Hiding</a>
+        <a href="#">2.3 Abstract Data Types</a>
+        <a href="#">2.4 Objects and Classes</a>
+        <a href="#">2.5 Attributes &amp; Methods</a>
+        <a href="#">2.6 C++ Class Declaration</a>
+        <a href="#">2.7 State, Identity, Behavior</a>
+        <a href="#">2.8 Constructors &amp; Destructors</a>
+        <a href="#">2.9 Instantiation of Objects</a>
+        <a href="#">2.10 Default Parameter Values</a>
+        <a href="#">2.11 Garbage Collection</a>
+        <a href="#">2.12 Abstract Classes</a>
+        <div class="unit">UNIT 3 — Inheritance &amp; Polymorphism</div><h4>Topics</h4>
+        <a href="../../unit-3/inheritance/index.html">3.1 Inheritance</a>
+        <a href="../../unit-3/polymorphism/index.html">3.2 Polymorphism</a>
+        <a href="#">3.3-3.6 (see Unit 3)</a>
+        <div class="unit">UNIT 4 — Generic Programming</div><h4>Topics</h4>
+        <a href="../../unit-4/templates/index.html">4.1 Templates</a>
+        <a href="#">4.2-4.7 (see Unit 4)</a>
+        <div class="unit">UNIT 5 — Streams, Files &amp; Exceptions</div><h4>Topics</h4>
+        <a href="../../unit-5/exception-handling/index.html">5.1 Exception Handling</a>
+        <a href="#">5.2-5.8 (see Unit 5)</a>
+        <div class="unit">LAB (NBC351)</div><h4>Programs</h4>
+        <a href="../../lab/index.html">Lab Index</a>
+        <a href="../../lab/program-01/index.html">P1. Functions</a>
+      </aside>
+      <main class="content">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a> › <a href="../index.html">Unit 2</a> › Encapsulation</nav>
+        <h1>Encapsulation in C++</h1>
+        <div class="meta"><span class="badge">Unit 2 · Topic 2.1</span><span>⏱ 10 min read</span><span>📊 1 diagram</span><span>❓ 5 MCQs</span></div>
+        <h2 id="introduction">Introduction</h2>
+        <p>Encapsulation is the bundling of data (variables) and the functions that operate on that data into a single unit called a <strong>class</strong>. It also hides the internal state from the outside world, exposing only a controlled public interface.</p>
+        <p>This is often called <em>data hiding</em>: the data members are made <code>private</code>, and access is provided through <code>public</code> getter/setter methods.</p>
+        <h2 id="diagram">Diagram</h2>
+        <div class="diagram-card">
+          <img src="../../diagrams/unit-2/encapsulation.svg" alt="Encapsulation diagram showing private data hidden inside a class with public methods as interface" width="800" height="500" />
+          <p class="diagram-caption">Fig 2.1 — Encapsulation wraps data + functions; data is private, accessed via public methods.</p>
+        </div>
+        <h2 id="definition">Definition</h2>
+        <div class="box-highlight"><strong>Encapsulation:</strong> The wrapping up of data and functions into a single unit (class), with data hidden from direct external access.</div>
+        <h2 id="code-example">C++ Code Example</h2>
+        <div class="code-block">
+          <button class="copy-btn">Copy</button>
+          <pre><code>#include &lt;iostream&gt;
+using namespace std;
+
+class Student {
+private:
+    int roll;
+    string name;
+public:
+    void set(int r, string n) { roll = r; name = n; }
+    void get() { cout &lt;&lt; roll &lt;&lt; " " &lt;&lt; name &lt;&lt; endl; }
+};
+
+int main() {
+    Student s;
+    s.set(101, "Ravi");
+    s.get();
+    // s.roll = 5;  // error: private
+    return 0;
+}</code></pre>
+        </div>
+        <h2 id="advantages">Advantages</h2>
+        <div class="box-success"><ul>
+          <li>Data protection and integrity.</li>
+          <li>Controlled access via methods.</li>
+          <li>Easier maintenance and modification.</li>
+          <li>Improved modularity.</li>
+        </ul></div>
+        <h2 id="questions">Important Questions</h2>
+        <h3>Short Questions</h3>
+        <ol>
+          <li>Define encapsulation.</li>
+          <li>Difference between encapsulation and abstraction?</li>
+          <li>Why are data members usually private?</li>
+          <li>What is data hiding?</li>
+        </ol>
+        <h3>Long Questions</h3>
+        <ol>
+          <li>Explain encapsulation with a C++ example.</li>
+          <li>Discuss advantages of encapsulation in software design.</li>
+        </ol>
+        <h2 id="mcq">MCQ Practice</h2>
+        <div class="mcq"><p class="mcq-q">1. Encapsulation is achieved by:</p><ul class="mcq-opt"><li data-correct="false">Inheritance</li><li data-correct="true">Access specifiers (private/public)</li><li data-correct="false">Templates</li><li data-correct="false">Virtual functions</li></ul><div class="mcq-answer">Answer: <strong>access specifiers</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">2. Private members are accessible:</p><ul class="mcq-opt"><li data-correct="true">Only within the class</li><li data-correct="false">From anywhere</li><li data-correct="false">From derived classes only</li><li data-correct="false">From main() only</li></ul><div class="mcq-answer">Answer: <strong>only within the class</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">3. Getter/setter methods are usually:</p><ul class="mcq-opt"><li data-correct="false">private</li><li data-correct="true">public</li><li data-correct="false">protected</li><li data-correct="false">static</li></ul><div class="mcq-answer">Answer: <strong>public</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">4. Which of these is NOT a benefit of encapsulation?</p><ul class="mcq-opt"><li data-correct="false">Data hiding</li><li data-correct="false">Modularity</li><li data-correct="true">Multiple inheritance</li><li data-correct="false">Maintainability</li></ul><div class="mcq-answer">Answer: <strong>multiple inheritance</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">5. By default, members of a class are:</p><ul class="mcq-opt"><li data-correct="true">private</li><li data-correct="false">public</li><li data-correct="false">protected</li><li data-correct="false">static</li></ul><div class="mcq-answer">Answer: <strong>private</strong>.</div></div>
+        <h2 id="revision">Quick Revision</h2>
+        <div class="box-success"><ul>
+          <li>Encapsulation = data + methods in one class.</li>
+          <li>Data hidden via private; access via public methods.</li>
+          <li>Default member access is private.</li>
+          <li>Improves security and maintainability.</li>
+        </ul></div>
+        <div class="page-nav">
+          <a href="../../unit-1/oop-basics/index.html"><span class="label">← Previous</span><span class="title">OOP Basics</span></a>
+          <a href="../../unit-3/inheritance/index.html"><span class="label">Next →</span><span class="title">Inheritance</span></a>
+        </div>
+      </main>
+      <aside class="toc"><h4>On this page</h4><ul>
+        <li><a href="#introduction">Introduction</a></li>
+        <li><a href="#diagram">Diagram</a></li>
+        <li><a href="#definition">Definition</a></li>
+        <li><a href="#code-example">Code Example</a></li>
+        <li><a href="#advantages">Advantages</a></li>
+        <li><a href="#questions">Important Questions</a></li>
+        <li><a href="#mcq">MCQ Practice</a></li>
+        <li><a href="#revision">Quick Revision</a></li>
+      </ul></aside>
+    </div>
+  </div>
+</body>
+</html>

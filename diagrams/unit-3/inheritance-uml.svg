@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">C++ Inheritance UML Diagram</title>
+  <desc id="desc">UML class diagram showing base class Vehicle with derived classes Car and Bike using public inheritance</desc>
+
+  <defs>
+    <marker id="inherit" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+    </marker>
+    <style>
+      .box { fill: #ffffff; stroke: #2563eb; stroke-width: 2; rx: 8; }
+      .box-dark { fill: #1e293b; stroke: #60a5fa; }
+      .title { font: bold 16px system-ui, -apple-system, Segoe UI, Roboto, sans-serif; fill: #1f2937; }
+      .title-dark { fill: #e2e8f0; }
+      .member { font: 13px system-ui, -apple-system, Segoe UI, Roboto, sans-serif; fill: #4b5563; }
+      .member-dark { fill: #cbd5e1; }
+      .label { font: 12px system-ui, -apple-system, Segoe UI, Roboto, sans-serif; fill: #6b7280; }
+      .sep { stroke: #e5e7eb; stroke-width: 1; }
+      @media (prefers-color-scheme: dark) {
+        .box { fill: #1e293b; stroke: #60a5fa; }
+        .title { fill: #e2e8f0; }
+        .member { fill: #cbd5e1; }
+        .sep { stroke: #334155; }
+      }
+    </style>
+  </defs>
+
+  <!-- Vehicle (base) -->
+  <g transform="translate(290,40)">
+    <rect class="box" width="220" height="150" />
+    <line class="sep" x1="0" y1="34" x2="220" y2="34"/>
+    <line class="sep" x1="0" y1="86" x2="220" y2="86"/>
+    <text class="title" x="110" y="22" text-anchor="middle">Vehicle</text>
+    <text class="member" x="12" y="56">- speed : int</text>
+    <text class="member" x="12" y="74">- fuel : float</text>
+    <text class="member" x="12" y="108">+ start() : void</text>
+    <text class="member" x="12" y="126">+ stop() : void</text>
+    <text class="member" x="12" y="144">+ accelerate() : void</text>
+  </g>
+
+  <!-- Car -->
+  <g transform="translate(90,300)">
+    <rect class="box" width="200" height="130" />
+    <line class="sep" x1="0" y1="34" x2="200" y2="34"/>
+    <line class="sep" x1="0" y1="76" x2="200" y2="76"/>
+    <text class="title" x="100" y="22" text-anchor="middle">Car</text>
+    <text class="member" x="12" y="56">- doors : int</text>
+    <text class="member" x="12" y="70">- trunkCapacity : float</text>
+    <text class="member" x="12" y="98">+ honk() : void</text>
+    <text class="member" x="12" y="116">+ openTrunk() : void</text>
+  </g>
+
+  <!-- Bike -->
+  <g transform="translate(510,300)">
+    <rect class="box" width="200" height="130" />
+    <line class="sep" x1="0" y1="34" x2="200" y2="34"/>
+    <line class="sep" x1="0" y1="76" x2="200" y2="76"/>
+    <text class="title" x="100" y="22" text-anchor="middle">Bike</text>
+    <text class="member" x="12" y="56">- gears : int</text>
+    <text class="member" x="12" y="70">- hasSidecar : bool</text>
+    <text class="member" x="12" y="98">+ wheelie() : void</text>
+    <text class="member" x="12" y="116">+ ringBell() : void</text>
+  </g>
+
+  <!-- Inheritance arrows -->
+  <line x1="190" y1="300" x2="340" y2="195" stroke="#2563eb" stroke-width="2" marker-end="url(#inherit)"/>
+  <line x1="610" y1="300" x2="460" y2="195" stroke="#2563eb" stroke-width="2" marker-end="url(#inherit)"/>
+
+  <!-- labels -->
+  <text class="label" x="250" y="255" text-anchor="middle">public</text>
+  <text class="label" x="550" y="255" text-anchor="middle">public</text>
+
+  <!-- caption -->
+  <text class="label" x="400" y="470" text-anchor="middle">UML: Car and Bike publicly inherit from Vehicle (is-a relationship)</text>
+</svg>

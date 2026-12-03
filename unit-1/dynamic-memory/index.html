@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dynamic Memory — OOP Notes</title>
+  <meta name="description" content="Dynamic memory allocation in C++ using new and delete." />
+  <link rel="stylesheet" href="../../css/styles.css" />
+  <script defer src="../../js/main.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <a class="logo" href="../../index.html"><img src="../../assets/images/logo.jpg" alt="logo" width="32" height="32" style="border-radius:8px;" /> OOP in C++ <span>Notes</span></a>
+      <div class="header-actions">
+        <div class="search-box"><span>🔍</span><input type="search" placeholder="Search…" aria-label="Search" /></div>
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+      </div>
+    </header>
+    <div class="layout">
+      <aside class="sidebar">
+        <h4>Navigation</h4>
+        <a href="../../index.html">🏠 Home</a>
+        <div class="unit">UNIT 1 — Introduction</div><h4>Topics</h4>
+        <a href="../oop-basics/index.html">1.1 Introducing OOP Approach</a>
+        <a href="../paradigms/index.html">1.2 Relating OOP Paradigms</a>
+        <a href="../basic-concepts/index.html">1.3 Basic Concepts of OOP</a>
+        <a href="../review-c/index.html">1.4 Review of C Programming</a>
+        <a href="../c-vs-cpp/index.html">1.5 C vs C++</a>
+        <a href="../io-streams/index.html">1.6 C++ I/O (cin, cout)</a>
+        <a class="active" href="index.html">1.7 Dynamic Memory</a>
+        <a href="../operators/index.html">1.8 Operators in C++</a>
+        <div class="unit">UNIT 2 — Classes &amp; Objects</div><h4>Topics</h4>
+        <a href="../../unit-2/encapsulation/index.html">2.1 Encapsulation</a>
+        <a href="#">2.2-2.12 (see Unit 2)</a>
+        <div class="unit">UNIT 3 — Inheritance &amp; Polymorphism</div><h4>Topics</h4>
+        <a href="../../unit-3/inheritance/index.html">3.1 Inheritance</a>
+        <a href="../../unit-3/polymorphism/index.html">3.2 Polymorphism</a>
+        <a href="../../unit-3/derivation-modes/index.html">3.3 Derivation Modes</a>
+        <a href="#">3.4-3.6 (see Unit 3)</a>
+        <div class="unit">UNIT 4 — Generic Programming</div><h4>Topics</h4>
+        <a href="../../unit-4/templates/index.html">4.1 Templates</a>
+        <a href="#">4.2-4.7 (see Unit 4)</a>
+        <div class="unit">UNIT 5 — Streams, Files &amp; Exceptions</div><h4>Topics</h4>
+        <a href="../../unit-5/exception-handling/index.html">5.1 Exception Handling</a>
+        <a href="#">5.2-5.8 (see Unit 5)</a>
+        <div class="unit">LAB (NBC351)</div><h4>Programs</h4>
+        <a href="../../lab/index.html">Lab Index</a>
+        <a href="../../lab/program-01/index.html">P1. Functions</a>
+      </aside>
+      <main class="content">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a> › <a href="../index.html">Unit 1</a> › Dynamic Memory</nav>
+        <h1>Dynamic Memory (new, delete)</h1>
+        <div class="meta"><span class="badge">Unit 1 · Topic 1.7</span><span>⏱ 8 min read</span><span>❓ 5 MCQs</span></div>
+        <h2 id="introduction">Introduction</h2>
+        <p>C++ allocates memory at runtime using <code>new</code> and frees it with <code>delete</code>. Useful when size is unknown at compile time.</p>
+        <h2 id="definition">Definition</h2>
+        <div class="box-highlight"><strong>new:</strong> allocates memory. <strong>delete:</strong> frees memory. Use delete[] for arrays.</div>
+        <h2 id="code-example">Code Example</h2>
+        <div class="code-block"><button class="copy-btn">Copy</button><pre><code>#include &lt;iostream&gt;
+using namespace std;
+int main(){
+    int* p = new int(5);
+    cout&lt;&lt;*p&lt;&lt;endl;
+    delete p;
+    int* arr = new int[3]{1,2,3};
+    delete[] arr;
+    return 0;
+}</code></pre></div>
+        <h2 id="questions">Important Questions</h2>
+        <h3>Short Questions</h3>
+        <ol><li>What is new?</li><li>What is delete?</li><li>Difference new vs malloc?</li><li>How to free array?</li></ol>
+        <h3>Long Questions</h3>
+        <ol><li>Explain dynamic memory in C++.</li><li>Discuss memory leaks.</li></ol>
+        <h2 id="mcq">MCQ Practice</h2>
+        <div class="mcq"><p class="mcq-q">1. new returns:</p><ul class="mcq-opt"><li data-correct="true">Pointer</li><li data-correct="false">Value</li><li data-correct="false">Reference</li><li data-correct="false">Type</li></ul><div class="mcq-answer">Answer: <strong>pointer</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">2. Free array with:</p><ul class="mcq-opt"><li data-correct="true">delete[]</li><li data-correct="false">delete</li><li data-correct="false">free</li><li data-correct="false">remove</li></ul><div class="mcq-answer">Answer: <strong>delete[]</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">3. new is an:</p><ul class="mcq-opt"><li data-correct="true">Operator</li><li data-correct="false">Function</li><li data-correct="false">Keyword only</li><li data-correct="false">Macro</li></ul><div class="mcq-answer">Answer: <strong>operator</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">4. Unfreed memory causes:</p><ul class="mcq-opt"><li data-correct="true">Memory leak</li><li data-correct="false">Compile error</li><li data-correct="false">Syntax error</li><li data-correct="false">Nothing</li></ul><div class="mcq-answer">Answer: <strong>memory leak</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">5. malloc is from:</p><ul class="mcq-opt"><li data-correct="true">C (stdlib)</li><li data-correct="false">C++ only</li><li data-correct="false">Java</li><li data-correct="false">Python</li></ul><div class="mcq-answer">Answer: <strong>C</strong>.</div></div>
+        <h2 id="revision">Quick Revision</h2>
+        <div class="box-success"><ul><li>new allocates, delete frees.</li><li>delete[] for arrays.</li><li>Avoid memory leaks.</li></ul></div>
+        <div class="page-nav">
+          <a href="../io-streams/index.html"><span class="label">← Previous</span><span class="title">C++ I/O</span></a>
+          <a href="../operators/index.html"><span class="label">Next →</span><span class="title">Operators</span></a>
+        </div>
+      </main>
+      <aside class="toc"><h4>On this page</h4><ul>
+        <li><a href="#introduction">Introduction</a></li>
+        <li><a href="#definition">Definition</a></li>
+        <li><a href="#code-example">Code Example</a></li>
+        <li><a href="#questions">Important Questions</a></li>
+        <li><a href="#mcq">MCQ Practice</a></li>
+        <li><a href="#revision">Quick Revision</a></li>
+      </ul></aside>
+    </div>
+  </div>
+</body>
+</html>

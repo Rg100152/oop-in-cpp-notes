@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <text x="400" y="40" text-anchor="middle" font-family="Verdana" font-size="22" font-weight="bold" fill="#2563eb">Four Pillars of OOP</text>
+  <rect x="60" y="120" width="160" height="80" rx="8" fill="#eef2ff" stroke="#2563eb"/>
+  <text x="140" y="155" text-anchor="middle" font-family="Verdana" font-size="14" font-weight="bold" fill="#1e40af">Encapsulation</text>
+  <text x="140" y="178" text-anchor="middle" font-family="Verdana" font-size="11" fill="#6b7280">data + methods</text>
+  <rect x="260" y="120" width="160" height="80" rx="8" fill="#fef3c7" stroke="#f59e0b"/>
+  <text x="340" y="155" text-anchor="middle" font-family="Verdana" font-size="14" font-weight="bold" fill="#92400e">Abstraction</text>
+  <text x="340" y="178" text-anchor="middle" font-family="Verdana" font-size="11" fill="#6b7280">hide details</text>
+  <rect x="380" y="260" width="160" height="80" rx="8" fill="#ecfdf5" stroke="#10b981"/>
+  <text x="460" y="295" text-anchor="middle" font-family="Verdana" font-size="14" font-weight="bold" fill="#065f46">Inheritance</text>
+  <text x="460" y="318" text-anchor="middle" font-family="Verdana" font-size="11" fill="#6b7280">code reuse</text>
+  <rect x="580" y="260" width="160" height="80" rx="8" fill="#fce7f3" stroke="#ec4899"/>
+  <text x="660" y="295" text-anchor="middle" font-family="Verdana" font-size="14" font-weight="bold" fill="#9d174d">Polymorphism</text>
+  <text x="660" y="318" text-anchor="middle" font-family="Verdana" font-size="11" fill="#6b7280">many forms</text>
+  <text x="400" y="420" text-anchor="middle" font-family="Verdana" font-size="13" fill="#6b7280">Supporting: Dynamic binding, Message passing, Classes/Objects</text>
+  <text x="400" y="460" text-anchor="middle" font-family="Verdana" font-size="12" fill="#6b7280">Fig: The four pillars of Object-Oriented Programming.</text>
+</svg>

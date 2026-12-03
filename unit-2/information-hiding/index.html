@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Information Hiding — OOP Notes</title>
+  <meta name="description" content="Information hiding in OOP." />
+  <link rel="stylesheet" href="../../css/styles.css" />
+  <script defer src="../../js/main.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <a class="logo" href="../../index.html"><img src="../../assets/images/logo.jpg" alt="logo" width="32" height="32" style="border-radius:8px;" /> OOP in C++ <span>Notes</span></a>
+      <div class="header-actions">
+        <div class="search-box"><span>🔍</span><input type="search" placeholder="Search…" aria-label="Search" /></div>
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+      </div>
+    </header>
+    <div class="layout">
+      <aside class="sidebar">
+        <h4>Navigation</h4>
+        <a href="../../index.html">🏠 Home</a>
+        <div class="unit">UNIT 2 — Classes &amp; Objects</div><h4>Topics</h4>
+        <a href="../encapsulation/index.html">2.1 Encapsulation</a>
+        <a class="active" href="../information-hiding/index.html">2.2 Information Hiding</a>
+        <a href="../adt/index.html">2.3 Abstract Data Types</a>
+        <a href="../objects-classes/index.html">2.4 Objects and Classes</a>
+        <a href="../attributes-methods/index.html">2.5 Attributes & Methods</a>
+        <a href="../class-declaration/index.html">2.6 C++ Class Declaration</a>
+        <a href="../state-identity-behavior/index.html">2.7 State, Identity, Behavior</a>
+        <a href="../constructors-destructors/index.html">2.8 Constructors & Destructors</a>
+        <a href="../instantiation/index.html">2.9 Instantiation of Objects</a>
+        <a href="../default-params/index.html">2.10 Default Parameter Values</a>
+        <a href="../garbage-collection/index.html">2.11 Garbage Collection</a>
+        <a href="../abstract-classes/index.html">2.12 Abstract Classes</a>
+        <div class="unit">LAB (NBC351)</div><h4>Programs</h4>
+        <a href="../../lab/index.html">Lab Index</a>
+
+      </aside>
+      <main class="content">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a> › <a href="../index.html">Unit 2</a> › 2.2 Information Hiding</nav>
+        <h1>Information Hiding</h1>
+        <div class="meta"><span class="badge">Unit 2 · Topic 2.2</span><span>⏱ 8 min read</span><span>❓ 5 MCQs</span></div>
+        <h2 id="introduction">Introduction</h2>
+        <p>Information hiding restricts access to an object's internal details, exposing only what is necessary through a public interface.</p>
+        <h2 id="definition">Definition</h2>
+        <div class="box-highlight"><strong>Information Hiding:</strong> Concealing implementation details; exposing only the interface.</div>
+        <h2 id="code-example">C++ Code Example</h2>
+        <div class="code-block"><button class="copy-btn">Copy</button><pre><code>#include <iostream>
+using namespace std;
+class BankAccount {
+    double balance; // hidden
+public:
+    void deposit(double a){ balance+=a; }
+    double getBalance(){ return balance; }
+};</code></pre></div>
+        <h2 id="questions">Important Questions</h2>
+        <h3>Short Questions</h3>
+        <ol><li>What is information hiding?</li><li>Difference hiding vs encapsulation?</li><li>Why hide data?</li><li>What is public interface?</li></ol>
+        <h3>Long Questions</h3>
+        <ol><li>Explain information hiding with example.</li><li>Discuss benefits of information hiding.</li></ol>
+        <h2 id="mcq">MCQ Practice</h2>
+        <div class="mcq"><p class="mcq-q">1. Information hiding is achieved by:</p><ul class="mcq-opt">
+        <li data-correct="true">Access specifiers</li>
+        <li data-correct="false">Inheritance</li>
+        <li data-correct="false">Templates</li>
+        <li data-correct="false">Virtual functions</li>
+</ul><div class="mcq-answer">Answer: <strong>Access specifiers</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">2. Hidden members are usually:</p><ul class="mcq-opt">
+        <li data-correct="true">private</li>
+        <li data-correct="false">public</li>
+        <li data-correct="false">protected</li>
+        <li data-correct="false">static</li>
+</ul><div class="mcq-answer">Answer: <strong>private</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">3. Public interface provides:</p><ul class="mcq-opt">
+        <li data-correct="true">Controlled access</li>
+        <li data-correct="false">Direct data access</li>
+        <li data-correct="false">Nothing</li>
+        <li data-correct="false">Compilation</li>
+</ul><div class="mcq-answer">Answer: <strong>Controlled access</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">4. Information hiding improves:</p><ul class="mcq-opt">
+        <li data-correct="true">Security</li>
+        <li data-correct="false">Speed</li>
+        <li data-correct="false">Memory</li>
+        <li data-correct="false">None</li>
+</ul><div class="mcq-answer">Answer: <strong>Security</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">5. Encapsulation is the mechanism for:</p><ul class="mcq-opt">
+        <li data-correct="true">Information hiding</li>
+        <li data-correct="false">Inheritance</li>
+        <li data-correct="false">Polymorphism</li>
+        <li data-correct="false">Templates</li>
+</ul><div class="mcq-answer">Answer: <strong>Information hiding</strong>.</div></div>
+
+        <h2 id="revision">Quick Revision</h2>
+        <div class="box-success"><ul><li>Hide data; expose interface.</li><li>Improves security and maintainability.</li></ul></div>
+        <div class="page-nav">
+          <a href="../encapsulation/index.html"><span class="label">← Previous</span><span class="title">Encapsulation</span></a>
+          <a href="../adt/index.html"><span class="label">Next →</span><span class="title">Abstract Data Types</span></a>
+        </div>
+      </main>
+      <aside class="toc"><h4>On this page</h4><ul>
+        <li><a href="#introduction">Introduction</a></li>
+        <li><a href="#definition">Definition</a></li>
+        <li><a href="#code-example">Code Example</a></li>
+        <li><a href="#questions">Important Questions</a></li>
+        <li><a href="#mcq">MCQ Practice</a></li>
+        <li><a href="#revision">Quick Revision</a></li>
+      </ul></aside>
+    </div>
+  </div>
+</body>
+</html>

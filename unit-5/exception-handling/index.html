@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exception Handling in C++ — OOP Notes</title>
+  <meta name="description" content="Exception handling in C++: try, throw, catch, multiple catch, flowchart, code and MCQs." />
+  <link rel="stylesheet" href="../../css/styles.css" />
+  <script defer src="../../js/main.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <a class="logo" href="../../index.html"><img src="../../assets/images/logo.jpg" alt="logo" width="32" height="32" style="border-radius:8px;" /> OOP in C++ <span>Notes</span></a>
+      <div class="header-actions">
+        <div class="search-box"><span>🔍</span><input type="search" placeholder="Search…" aria-label="Search" /></div>
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+      </div>
+    </header>
+    <div class="layout">
+      <aside class="sidebar">
+        <h4>Navigation</h4>
+        <a href="../../index.html">🏠 Home</a>
+        <div class="unit">UNIT 1 — Introduction</div><h4>Topics</h4>
+        <a href="../../unit-1/oop-basics/index.html">1.1 Introducing OOP Approach</a>
+        <a href="#">1.2-1.8 (see Unit 1)</a>
+        <div class="unit">UNIT 2 — Classes &amp; Objects</div><h4>Topics</h4>
+        <a href="../../unit-2/encapsulation/index.html">2.1 Encapsulation</a>
+        <a href="#">2.2-2.12 (see Unit 2)</a>
+        <div class="unit">UNIT 3 — Inheritance &amp; Polymorphism</div><h4>Topics</h4>
+        <a href="../../unit-3/inheritance/index.html">3.1 Inheritance</a>
+        <a href="../../unit-3/polymorphism/index.html">3.2 Polymorphism</a>
+        <a href="#">3.3-3.6 (see Unit 3)</a>
+        <div class="unit">UNIT 4 — Generic Programming</div><h4>Topics</h4>
+        <a href="../../unit-4/templates/index.html">4.1 Templates</a>
+        <a href="#">4.2-4.7 (see Unit 4)</a>
+        <div class="unit">UNIT 5 — Streams, Files &amp; Exceptions</div><h4>Topics</h4>
+        <a class="active" href="index.html">5.1 Exception Handling</a>
+        <a href="#">5.2 Stream Class Hierarchy</a>
+        <a href="#">5.3 Stream Classes</a>
+        <a href="#">5.4 Stream Errors</a>
+        <a href="#">5.5 Disk File I/O</a>
+        <a href="#">5.6 File Pointers</a>
+        <a href="#">5.7 Error Handling in File I/O</a>
+        <a href="#">5.8 Multiple Catch</a>
+        <div class="unit">LAB (NBC351)</div><h4>Programs</h4>
+        <a href="../../lab/index.html">Lab Index</a>
+        <a href="../../lab/program-01/index.html">P1. Functions</a>
+      </aside>
+      <main class="content">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a> › <a href="../index.html">Unit 5</a> › Exception Handling</nav>
+        <h1>Exception Handling in C++</h1>
+        <div class="meta"><span class="badge">Unit 5 · Topic 5.1</span><span>⏱ 10 min read</span><span>📊 1 diagram</span><span>❓ 5 MCQs</span></div>
+        <h2 id="introduction">Introduction</h2>
+        <p>Exception handling deals with runtime errors gracefully using <code>try</code>, <code>throw</code>, and <code>catch</code> blocks, preventing abrupt program termination.</p>
+        <h2 id="diagram">Flow Diagram</h2>
+        <div class="diagram-card">
+          <img src="../../diagrams/unit-5/exception-flow.svg" alt="Exception handling flow: try throw catch resume" width="800" height="500" />
+          <p class="diagram-caption">Fig 5.1 — Control flows from try → throw → catch → resume.</p>
+        </div>
+        <h2 id="definition">Definition</h2>
+        <div class="box-highlight"><strong>Exception Handling:</strong> Mechanism to transfer control to a handler when an abnormal condition occurs during execution.</div>
+        <h2 id="code-example">C++ Code Example</h2>
+        <div class="code-block"><button class="copy-btn">Copy</button><pre><code>#include &lt;iostream&gt;
+using namespace std;
+int main() {
+    int a, b;
+    cout &lt;&lt; "Enter two numbers: ";
+    cin &gt;&gt; a &gt;&gt; b;
+    try {
+        if (b == 0) throw b;
+        cout &lt;&lt; "Result: " &lt;&lt; a/b &lt;&lt; endl;
+    } catch (int x) {
+        cout &lt;&lt; "Cannot divide by zero!" &lt;&lt; endl;
+    }
+    return 0;
+}</code></pre></div>
+        <h2 id="multiple-catch">Multiple Catch</h2>
+        <p>You can have multiple catch blocks for different types, plus <code>catch(...)</code> to catch all.</p>
+        <div class="code-block"><button class="copy-btn">Copy</button><pre><code>catch (int i) { /* int */ }
+catch (float f) { /* float */ }
+catch (...) { /* all others */ }</code></pre></div>
+        <h2 id="questions">Important Questions</h2>
+        <h3>Short Questions</h3>
+        <ol>
+          <li>What is an exception?</li>
+          <li>Difference between throw and catch?</li>
+          <li>What is catch(...) ?</li>
+          <li>Can we have multiple catch blocks?</li>
+        </ol>
+        <h3>Long Questions</h3>
+        <ol>
+          <li>Explain try-throw-catch with an example.</li>
+          <li>Discuss multiple catch and catch-all.</li>
+        </ol>
+        <h2 id="mcq">MCQ Practice</h2>
+        <div class="mcq"><p class="mcq-q">1. Keyword to raise an exception is:</p><ul class="mcq-opt"><li data-correct="true">throw</li><li data-correct="false">raise</li><li data-correct="false">catch</li><li data-correct="false">try</li></ul><div class="mcq-answer">Answer: <strong>throw</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">2. A try block must be followed by:</p><ul class="mcq-opt"><li data-correct="false">throw</li><li data-correct="true">catch</li><li data-correct="false">return</li><li data-correct="false">exit</li></ul><div class="mcq-answer">Answer: <strong>catch</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">3. catch(...) catches:</p><ul class="mcq-opt"><li data-correct="true">Any exception</li><li data-correct="false">Only int</li><li data-correct="false">Only char</li><li data-correct="false">Nothing</li></ul><div class="mcq-answer">Answer: <strong>any exception</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">4. Exception handling prevents:</p><ul class="mcq-opt"><li data-correct="false">Compile errors</li><li data-correct="true">Abrupt termination</li><li data-correct="false">Syntax errors</li><li data-correct="false">Linker errors</li></ul><div class="mcq-answer">Answer: <strong>abrupt termination</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">5. Which is NOT a part of exception handling?</p><ul class="mcq-opt"><li data-correct="false">try</li><li data-correct="false">throw</li><li data-correct="false">catch</li><li data-correct="true">finally</li></ul><div class="mcq-answer">Answer: <strong>finally</strong> (not in C++).</div></div>
+        <h2 id="revision">Quick Revision</h2>
+        <div class="box-success"><ul>
+          <li>try: guarded block.</li>
+          <li>throw: raise exception.</li>
+          <li>catch: handle by type.</li>
+          <li>catch(...) catches all.</li>
+        </ul></div>
+        <div class="page-nav">
+          <a href="../../unit-4/templates/index.html"><span class="label">← Previous</span><span class="title">Templates</span></a>
+          <a href="../../index.html"><span class="label">Next →</span><span class="title">Home</span></a>
+        </div>
+      </main>
+      <aside class="toc"><h4>On this page</h4><ul>
+        <li><a href="#introduction">Introduction</a></li>
+        <li><a href="#diagram">Diagram</a></li>
+        <li><a href="#definition">Definition</a></li>
+        <li><a href="#code-example">Code Example</a></li>
+        <li><a href="#multiple-catch">Multiple Catch</a></li>
+        <li><a href="#questions">Important Questions</a></li>
+        <li><a href="#mcq">MCQ Practice</a></li>
+        <li><a href="#revision">Quick Revision</a></li>
+      </ul></aside>
+    </div>
+  </div>
+</body>
+</html>

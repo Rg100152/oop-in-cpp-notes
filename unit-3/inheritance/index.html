@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inheritance in C++ — OOP Notes</title>
+  <meta name="description" content="Learn Inheritance in C++: definition, types (public, private, protected), UML diagrams, code examples, advantages and MCQs for exam preparation." />
+  <link rel="stylesheet" href="../../css/styles.css" />
+  <script defer src="../../js/main.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LearningResource",
+    "name": "Inheritance in C++",
+    "description": "Complete notes on Inheritance in C++ with diagrams and MCQs",
+    "educationalLevel": "Undergraduate",
+    "learningResourceType": "Notes"
+  }
+  </script>
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <a class="logo" href="../../index.html"><img src="../../assets/images/logo.jpg" alt="OOP in C++ Notes logo" width="32" height="32" style="border-radius:8px;" /> OOP in C++ <span>Notes</span></a>
+      <div class="header-actions">
+        <div class="search-box">
+          <span>🔍</span>
+          <input type="search" placeholder="Search topics…" aria-label="Search" />
+        </div>
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+      </div>
+    </header>
+
+    <div class="layout">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <h4>Navigation</h4>
+        <a href="../../index.html">🏠 Home</a>
+
+        <div class="unit">UNIT 1 — Introduction</div>
+        <h4>Topics</h4>
+        <a href="#">1.1 Introducing OOP Approach</a>
+        <a href="#">1.2 Relating OOP Paradigms</a>
+        <a href="#">1.3 Basic Concepts of OOP</a>
+        <a href="#">1.4 Review of C Programming</a>
+        <a href="#">1.5 C vs C++</a>
+        <a href="#">1.6 C++ I/O (cin, cout)</a>
+        <a href="#">1.7 Dynamic Memory</a>
+        <a href="#">1.8 Operators in C++</a>
+
+        <div class="unit">UNIT 2 — Classes &amp; Objects</div>
+        <h4>Topics</h4>
+        <a href="#">2.1 Encapsulation</a>
+        <a href="#">2.2 Information Hiding</a>
+        <a href="#">2.3 Abstract Data Types</a>
+        <a href="#">2.4 Objects and Classes</a>
+        <a href="#">2.5 Attributes &amp; Methods</a>
+        <a href="#">2.6 C++ Class Declaration</a>
+        <a href="#">2.7 State, Identity, Behavior</a>
+        <a href="#">2.8 Constructors &amp; Destructors</a>
+        <a href="#">2.9 Instantiation of Objects</a>
+        <a href="#">2.10 Default Parameter Values</a>
+        <a href="#">2.11 Garbage Collection</a>
+        <a href="#">2.12 Abstract Classes</a>
+
+        <div class="unit">UNIT 3 — Inheritance &amp; Polymorphism</div>
+        <h4>Topics</h4>
+        <a class="active" href="index.html">3.1 Inheritance & Class Hierarchy</a>
+        <a href="#">3.2 Derivation (public/private/protected)</a>
+        <a href="#">3.3 Aggregation, Composition vs Classification</a>
+        <a href="#">3.4 Polymorphism & Categorization</a>
+        <a href="#">3.5 Method Polymorphism & by Parameter</a>
+        <a href="#">3.6 Operator Overloading</a>
+        <a href="#">3.7 Parametric Polymorphism</a>
+
+        <div class="unit">UNIT 4 — Generic Programming</div>
+        <h4>Topics</h4>
+        <a href="#">4.1 Introduction to Generic Programming</a>
+        <a href="#">4.2 Class Templates</a>
+        <a href="#">4.3 Multi-Param Class Templates</a>
+        <a href="#">4.4 Template Functions</a>
+        <a href="#">4.5 Multi-Param Function Templates</a>
+        <a href="#">4.6 Overloading of Template Functions</a>
+        <a href="#">4.7 Standard Template Library</a>
+
+        <div class="unit">UNIT 5 — Streams, Files &amp; Exceptions</div>
+        <h4>Topics</h4>
+        <a href="#">5.1 Stream Class Hierarchy</a>
+        <a href="#">5.2 Stream Classes</a>
+        <a href="#">5.3 Stream Errors</a>
+        <a href="#">5.4 Disk File I/O with Streams</a>
+        <a href="#">5.5 File Pointers</a>
+        <a href="#">5.6 Exception Handling Mechanism</a>
+        <a href="#">5.7 Error Handling in File I/O</a>
+        <a href="#">5.8 Multiple Catch Statements</a>
+
+        <div class="unit">LAB (NBC351)</div>
+        <h4>Programs</h4>
+        <a href="../../lab/index.html">Lab Index</a>
+        <a href="../../lab/program-01/index.html">P1. Functions</a>
+        <a href="#">P2. Default Arguments</a>
+        <a href="#">P3. Call by Value/Address/Reference</a>
+        <a href="#">P4. Objects, Members, Constructors</a>
+        <a href="#">P5. Classes with Primitive Members</a>
+        <a href="#">P6. Classes with Arrays</a>
+        <a href="#">P7. Classes with Pointers</a>
+        <a href="#">P8. Constant Data Members</a>
+        <a href="#">P9. Static Member Functions</a>
+        <a href="#">P10. Compile-time Polymorphism</a>
+        <a href="#">P11. Operator Overloading</a>
+        <a href="#">P12. Function Overloading</a>
+        <a href="#">P13. Run-time Polymorphism</a>
+        <a href="#">P14. Inheritance</a>
+        <a href="#">P15. Virtual Functions</a>
+        <a href="#">P16. Virtual Base Classes</a>
+        <a href="#">P17. Templates</a>
+        <a href="#">P18. File Handling</a>
+        <a href="#">P19. Sequential File Access</a>
+        <a href="#">P20. Random File Access</a>
+      </aside>
+
+      <!-- Main content -->
+      <main class="content">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../../index.html">Home</a> › <a href="#">Unit 3</a> › Inheritance
+        </nav>
+
+        <h1>Inheritance in C++</h1>
+        <div class="meta">
+          <span class="badge">Unit 3 · Topic 3.1</span>
+          <span>⏱ 12 min read</span>
+          <span>📊 2 diagrams</span>
+          <span>❓ 5 MCQs</span>
+        </div>
+
+        <!-- Introduction -->
+        <h2 id="introduction">Introduction</h2>
+        <p>
+          Inheritance is one of the four pillars of Object-Oriented Programming (OOP). It allows a
+          new class (called the <strong>derived</strong> or <strong>child</strong> class) to acquire
+          the properties and behaviors of an existing class (called the <strong>base</strong> or
+          <strong>parent</strong> class). This promotes <em>code reusability</em>, <em>extensibility</em>,
+          and models real-world "is-a" relationships.
+        </p>
+        <p>
+          For example, a <code>Car</code> is a <code>Vehicle</code>, and a <code>Bike</code> is also a
+          <code>Vehicle</code>. Instead of rewriting speed, fuel, start() and stop() for each, we put
+          them once in <code>Vehicle</code> and let <code>Car</code> and <code>Bike</code> inherit them.
+        </p>
+
+        <!-- Diagram -->
+        <h2 id="diagram">UML Class Diagram</h2>
+        <div class="diagram-card">
+          <img src="../../diagrams/unit-3/inheritance-uml.svg" alt="C++ inheritance UML diagram showing base class Vehicle with derived classes Car and Bike" width="800" height="500" />
+          <p class="diagram-caption">Fig 3.1 — Vehicle is the base class; Car and Bike publicly inherit from it (is-a relationship).</p>
+        </div>
+
+        <!-- Definition box -->
+        <h2 id="definition">Definition</h2>
+        <div class="box-highlight">
+          <strong>Inheritance:</strong> A mechanism by which a derived class acquires all the (non-private)
+          members of a base class, enabling code reuse and hierarchical classification of types.
+        </div>
+        <p>
+          Syntax in C++:
+        </p>
+        <div class="code-block">
+          <button class="copy-btn">Copy</button>
+          <pre><code>class DerivedClass : access-specifier BaseClass {
+    // additional members of DerivedClass
+};</code></pre>
+        </div>
+        <p>
+          The <code>access-specifier</code> can be <code>public</code>, <code>private</code>, or
+          <code>protected</code>. It controls how the inherited members are accessed in the derived class.
+        </p>
+
+        <!-- Types of inheritance -->
+        <h2 id="types">Types of Inheritance (Access Specifiers)</h2>
+        <div class="grid-2">
+          <div class="adv-card">
+            <h4>Public Inheritance</h4>
+            <p>Base <code>public</code> → Derived <code>public</code>; base <code>protected</code> → Derived <code>protected</code>.</p>
+            <p>Represents a true "is-a" relationship. Most common.</p>
+          </div>
+          <div class="adv-card">
+            <h4>Private Inheritance</h4>
+            <p>All inherited members become <code>private</code> in derived class. Used for "implemented-in-terms-of".</p>
+          </div>
+          <div class="adv-card">
+            <h4>Protected Inheritance</h4>
+            <p>Inherited members become <code>protected</code>. Rare; used in framework design.</p>
+          </div>
+          <div class="adv-card">
+            <h4>Multiple Inheritance</h4>
+            <p>A derived class inherits from more than one base class. Powerful but needs care (diamond problem).</p>
+          </div>
+        </div>
+
+        <!-- Mermaid diagram -->
+        <h2 id="inheritance-types">Inheritance Types Tree</h2>
+        <div class="mermaid">
+classDiagram
+    Inheritance <|-- Single
+    Inheritance <|-- Multiple
+    Inheritance <|-- Multilevel
+    Inheritance <|-- Hierarchical
+    Inheritance <|-- Hybrid
+        </div>
+        <p class="diagram-caption">Fig 3.2 — Classification of inheritance by number of base/derived classes.</p>
+
+        <!-- Code example -->
+        <h2 id="code-example">C++ Code Example</h2>
+        <p>A complete example demonstrating public inheritance:</p>
+        <div class="code-block">
+          <button class="copy-btn">Copy</button>
+          <pre><code>#include &lt;iostream&gt;
+using namespace std;
+
+class Vehicle {
+protected:
+    int speed;
+public:
+    Vehicle() : speed(0) {}
+    void start() { cout &lt;&lt; "Vehicle started\n"; }
+    void stop()  { cout &lt;&lt; "Vehicle stopped\n"; }
+};
+
+class Car : public Vehicle {
+private:
+    int doors;
+public:
+    Car(int d) : doors(d) {}
+    void honk() { cout &lt;&lt; "Car honks! Doors: " &lt;&lt; doors &lt;&lt; "\n"; }
+};
+
+class Bike : public Vehicle {
+private:
+    int gears;
+public:
+    Bike(int g) : gears(g) {}
+    void wheelie() { cout &lt;&lt; "Bike does a wheelie! Gears: " &lt;&lt; gears &lt;&lt; "\n"; }
+};
+
+int main() {
+    Car c(4);
+    c.start();
+    c.honk();
+    c.stop();
+
+    Bike b(6);
+    b.start();
+    b.wheelie();
+    b.stop();
+    return 0;
+}</code></pre>
+        </div>
+
+        <!-- Real-world example -->
+        <h2 id="real-world">Real-World Example</h2>
+        <p>
+          Think of an <strong>Employee</strong> base class (name, id, salary) and derived classes
+          <code>Manager</code>, <code>Developer</code>, <code>Designer</code>. Each derived class
+          reuses common data and adds its own (e.g., <code>Developer</code> has <code>programmingLanguage</code>).
+        </p>
+
+        <!-- Advantages / Disadvantages -->
+        <h2 id="pros-cons">Advantages &amp; Disadvantages</h2>
+        <div class="grid-2">
+          <div class="adv-card pros">
+            <h4>✅ Advantages</h4>
+            <ul>
+              <li>Code reusability</li>
+              <li>Extensibility (add features easily)</li>
+              <li>Polymorphism support</li>
+              <li>Logical classification (is-a)</li>
+            </ul>
+          </div>
+          <div class="adv-card cons">
+            <h4>❌ Disadvantages</h4>
+            <ul>
+              <li>Tight coupling between base &amp; derived</li>
+              <li>Multiple inheritance complexity</li>
+              <li>Can break encapsulation if misused</li>
+              <li>Deep hierarchies are hard to maintain</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Important questions -->
+        <h2 id="questions">Important Questions</h2>
+        <h3>Short Questions</h3>
+        <ol>
+          <li>Define inheritance in OOP.</li>
+          <li>Differentiate between base class and derived class.</li>
+          <li>What is the default access specifier in C++ class inheritance?</li>
+          <li>Name the types of inheritance in C++.</li>
+        </ol>
+        <h3>Long Questions</h3>
+        <ol>
+          <li>Explain public, private and protected inheritance with examples.</li>
+          <li>Discuss advantages and disadvantages of inheritance.</li>
+          <li>Write a C++ program demonstrating multilevel inheritance.</li>
+        </ol>
+
+        <!-- MCQ -->
+        <h2 id="mcq">MCQ Practice</h2>
+
+        <div class="mcq">
+          <p class="mcq-q">1. Which keyword is used to inherit a class in C++?</p>
+          <ul class="mcq-opt">
+            <li data-correct="false">inherits</li>
+            <li data-correct="true">:</li>
+            <li data-correct="false">extends</li>
+            <li data-correct="false">implements</li>
+          </ul>
+          <div class="mcq-answer">Answer: <strong>:</strong> — e.g. <code>class Car : public Vehicle</code>.</div>
+        </div>
+
+        <div class="mcq">
+          <p class="mcq-q">2. In public inheritance, a public member of base becomes:</p>
+          <ul class="mcq-opt">
+            <li data-correct="false">private in derived</li>
+            <li data-correct="true">public in derived</li>
+            <li data-correct="false">protected in derived</li>
+            <li data-correct="false">inaccessible</li>
+          </ul>
+          <div class="mcq-answer">Answer: <strong>public in derived</strong>.</div>
+        </div>
+
+        <div class="mcq">
+          <p class="mcq-q">3. Which inheritance type represents a true "is-a" relationship?</p>
+          <ul class="mcq-opt">
+            <li data-correct="true">Public inheritance</li>
+            <li data-correct="false">Private inheritance</li>
+            <li data-correct="false">Protected inheritance</li>
+            <li data-correct="false">Multiple inheritance</li>
+          </ul>
+          <div class="mcq-answer">Answer: <strong>Public inheritance</strong>.</div>
+        </div>
+
+        <div class="mcq">
+          <p class="mcq-q">4. The problem where a class inherits the same base twice through multiple paths is called:</p>
+          <ul class="mcq-opt">
+            <li data-correct="false">Diamond of death</li>
+            <li data-correct="true">Diamond problem</li>
+            <li data-correct="false">Ambiguity error</li>
+            <li data-correct="false">Virtual clash</li>
+          </ul>
+          <div class="mcq-answer">Answer: <strong>Diamond problem</strong> — solved using virtual inheritance.</div>
+        </div>
+
+        <div class="mcq">
+          <p class="mcq-q">5. Which of the following is NOT a type of inheritance?</p>
+          <ul class="mcq-opt">
+            <li data-correct="false">Single</li>
+            <li data-correct="false">Multiple</li>
+            <li data-correct="false">Multilevel</li>
+            <li data-correct="true">Circular</li>
+          </ul>
+          <div class="mcq-answer">Answer: <strong>Circular</strong> is not a standard inheritance type.</div>
+        </div>
+
+        <!-- Quick revision -->
+        <h2 id="revision">Quick Revision</h2>
+        <div class="box-success">
+          <ul>
+            <li>Inheritance = derived class acquires base class members.</li>
+            <li>Access specifiers: public, private, protected.</li>
+            <li>Types: single, multiple, multilevel, hierarchical, hybrid.</li>
+            <li>Public inheritance → true "is-a" relationship.</li>
+            <li>Solves code reuse; beware of tight coupling.</li>
+          </ul>
+        </div>
+
+        <!-- Page nav -->
+        <div class="page-nav">
+          <a href="#">
+            <span class="label">← Previous</span>
+            <span class="title">Polymorphism (overview)</span>
+          </a>
+          <a href="#">
+            <span class="label">Next →</span>
+            <span class="title">Class Hierarchy</span>
+          </a>
+        </div>
+      </main>
+
+      <!-- TOC -->
+      <aside class="toc">
+        <h4>On this page</h4>
+        <ul>
+          <li><a href="#introduction">Introduction</a></li>
+          <li><a href="#diagram">UML Diagram</a></li>
+          <li><a href="#definition">Definition</a></li>
+          <li><a href="#types">Types (Access)</a></li>
+          <li><a href="#inheritance-types">Inheritance Types</a></li>
+          <li><a href="#code-example">Code Example</a></li>
+          <li><a href="#real-world">Real-World Example</a></li>
+          <li><a href="#pros-cons">Pros &amp; Cons</a></li>
+          <li><a href="#questions">Important Questions</a></li>
+          <li><a href="#mcq">MCQ Practice</a></li>
+          <li><a href="#revision">Quick Revision</a></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+
+  <!-- Mermaid (optional, for diagrams) -->
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+  <script>
+    if (window.mermaid) {
+      mermaid.initialize({ startOnLoad: true, theme: 'default' });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lab P11 — Demonstrate operator overloading. (NBC351)</title>
+  <meta name="description" content="NBC351 Lab Program 11: Demonstrate operator overloading.. Code, explanation and MCQs." />
+  <link rel="stylesheet" href="../../css/styles.css" />
+  <script defer src="../../js/main.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <a class="logo" href="../../index.html"><img src="../../assets/images/logo.jpg" alt="OOP in C++ Notes logo" width="32" height="32" style="border-radius:8px;" /> OOP in C++ <span>Notes</span></a>
+      <div class="header-actions">
+        <div class="search-box"><span>🔍</span><input type="search" placeholder="Search…" aria-label="Search" /></div>
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+      </div>
+    </header>
+    <div class="layout">
+      <aside class="sidebar">
+        <h4>Navigation</h4>
+        <a href="../../index.html">🏠 Home</a>
+        <a href="../index.html">🧪 Lab Index</a>
+        <div class="unit">LAB (NBC351)</div>
+        <h4>Programs</h4>
+        <a href="../program-01/index.html">P1. Functions</a>
+        <a href="../program-02/index.html">P2. Default Arguments</a>
+        <a href="../program-03/index.html">P3. Call by Value/Address/Reference</a>
+        <a href="../program-04/index.html">P4. Objects, Members, Constructors</a>
+        <a href="../program-05/index.html">P5. Classes with Primitive Members</a>
+        <a href="../program-06/index.html">P6. Classes with Arrays</a>
+        <a href="../program-07/index.html">P7. Classes with Pointers</a>
+        <a href="../program-08/index.html">P8. Constant Data Members</a>
+        <a href="../program-09/index.html">P9. Static Member Functions</a>
+        <a href="../program-10/index.html">P10. Compile-time Polymorphism</a>
+        <a class="active" href="../program-11/index.html">P11. Operator Overloading</a>
+        <a href="../program-12/index.html">P12. Function Overloading</a>
+        <a href="../program-13/index.html">P13. Run-time Polymorphism</a>
+        <a href="../program-14/index.html">P14. Inheritance</a>
+        <a href="../program-15/index.html">P15. Virtual Functions</a>
+        <a href="../program-16/index.html">P16. Virtual Base Classes</a>
+        <a href="../program-17/index.html">P17. Templates</a>
+        <a href="../program-18/index.html">P18. File Handling</a>
+        <a href="../program-19/index.html">P19. Sequential File Access</a>
+        <a href="../program-20/index.html">P20. Random File Access</a>
+
+      </aside>
+      <main class="content">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a> › <a href="../index.html">Lab</a> › Program 11</nav>
+        <h1>Lab P11 — Demonstrate operator overloading.</h1>
+        <div class="meta"><span class="badge">NBC351 · Program 11</span><span>⏱ 8 min read</span><span>❓ 5 MCQs</span></div>
+        <h2 id="aim">Aim</h2>
+        <div class="box-highlight"><strong>Aim:</strong> Demonstrate operator overloading for complex numbers.</div>
+        <h2 id="theory">Theory</h2>
+        <p>Demonstrate operator overloading for complex numbers.</p>
+        <h2 id="code">C++ Program</h2>
+        <div class="code-block"><button class="copy-btn">Copy</button><pre><code>#include <iostream>
+using namespace std;
+class Complex {
+    int r,i;
+public:
+    Complex(int a=0,int b=0):r(a),i(b){}
+    Complex operator+(Complex c){ return Complex(r+c.r,i+c.i); }
+    void show(){ cout<<r<<"+"<<i<<"i\n"; }
+};
+int main(){ Complex a(1,2),b(3,4); Complex c=a+b; c.show(); return 0; }</code></pre></div>
+        <h2 id="output">Expected Output</h2>
+        <div class="code-block"><pre><code>4+6i</code></pre></div>
+        <h2 id="explanation">Explanation</h2>
+        <ul><li>operator+ defined for Complex.</li><li>a+b calls operator+.</li></ul>
+        <h2 id="questions">Viva / Important Questions</h2>
+        <h3>Short Questions</h3>
+        <ol><li>What is operator overloading?</li><li>Which operators cannot be overloaded?</li></ol>
+        <h3>Long Questions</h3>
+        <ol><li>Explain the program in detail.</li><li>Discuss key concepts demonstrated.</li></ol>
+        <h2 id="mcq">MCQ Practice</h2>
+        <div class="mcq">
+          <p class="mcq-q">1. Operator overloading is:</p>
+          <ul class="mcq-opt">
+            <li data-correct="true">Compile-time polymorphism</li>
+            <li data-correct="false">Run-time</li>
+            <li data-correct="false">Inheritance</li>
+            <li data-correct="false">None</li>
+          </ul>
+          <div class="mcq-answer">Answer: <strong>Compile-time polymorphism</strong>.</div>
+        </div>
+        <div class="mcq">
+          <p class="mcq-q">2. Cannot overload:</p>
+          <ul class="mcq-opt">
+            <li data-correct="true">::</li>
+            <li data-correct="false">.</li>
+            <li data-correct="false">.*</li>
+            <li data-correct="false">sizeof</li>
+          </ul>
+          <div class="mcq-answer">Answer: <strong>::</strong>.</div>
+        </div>
+        <div class="mcq">
+          <p class="mcq-q">3. Overloaded operator must have:</p>
+          <ul class="mcq-opt">
+            <li data-correct="true">At least one user-defined operand</li>
+            <li data-correct="false">Both built-in</li>
+            <li data-correct="false">None</li>
+            <li data-correct="false">Return type</li>
+          </ul>
+          <div class="mcq-answer">Answer: <strong>At least one user-defined operand</strong>.</div>
+        </div>
+        <div class="mcq">
+          <p class="mcq-q">4. Friend functions can overload:</p>
+          <ul class="mcq-opt">
+            <li data-correct="true">Yes</li>
+            <li data-correct="false">No</li>
+            <li data-correct="false">Only +</li>
+            <li data-correct="false">Only -</li>
+          </ul>
+          <div class="mcq-answer">Answer: <strong>Yes</strong>.</div>
+        </div>
+        <div class="mcq">
+          <p class="mcq-q">5. Improves:</p>
+          <ul class="mcq-opt">
+            <li data-correct="true">Readability</li>
+            <li data-correct="false">Speed</li>
+            <li data-correct="false">Memory</li>
+            <li data-correct="false">None</li>
+          </ul>
+          <div class="mcq-answer">Answer: <strong>Readability</strong>.</div>
+        </div>
+
+        <h2 id="revision">Quick Revision</h2>
+        <div class="box-success"><ul><li>Overload operators for classes.</li><li>Cannot overload :: . .* sizeof.</li></ul></div>
+        <div class="page-nav">
+          <a href="../program-10/index.html"><span class="label">← Previous</span><span class="title">P10. P10. Compile-time Polymorphism</span></a>
+          <a href="../program-12/index.html"><span class="label">Next →</span><span class="title">P12. P12. Function Overloading</span></a>
+        </div>
+      </main>
+      <aside class="toc"><h4>On this page</h4><ul>
+        <li><a href="#aim">Aim</a></li>
+        <li><a href="#theory">Theory</a></li>
+        <li><a href="#code">Program</a></li>
+        <li><a href="#output">Output</a></li>
+        <li><a href="#explanation">Explanation</a></li>
+        <li><a href="#questions">Viva Qs</a></li>
+        <li><a href="#mcq">MCQ Practice</a></li>
+        <li><a href="#revision">Quick Revision</a></li>
+      </ul></aside>
+    </div>
+  </div>
+</body>
+</html>

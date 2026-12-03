@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"/><title>Derivation Modes</title><link rel="stylesheet" href="../../css/styles.css"/><script defer src="../../js/main.js"></script></head><body>
+<div class="app"><header class="header"><a class="logo" href="../../index.html">OOP in C++ Notes</a></header>
+<main class="content">
+<nav class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../index.html">Unit 3</a> › Derivation Modes</nav>
+<h1>Derivation Modes (public/private/protected)</h1>
+<div class="meta"><span class="badge">Unit 3 · Topic 3.3</span></div>
+<h2 id="introduction">Introduction</h2><p>The access specifier in inheritance controls how base members are inherited into the derived class.</p>
+<h2 id="definition">Definition</h2><div class="box-highlight"><strong>public:</strong> base public→derived public. <strong>private:</strong> all→private. <strong>protected:</strong> public/protected→protected.</div>
+<h2 id="code-example">Code Example</h2><div class="code-block"><pre><code>class Base { public: int x; protected: int y; private: int z; };
+class D1 : public Base {};    // x public, y protected
+class D2 : private Base {};   // x,y private
+class D3 : protected Base {};  // x,y protected
+</code></pre></div>
+<h2 id="questions">Important Questions</h2>
+<h3>Short Questions</h3>
+<ol><li>What are derivation modes?</li><li>Difference public vs private inheritance?</li><li>When use protected?</li><li>Default inheritance mode in class?</li></ol>
+<h3>Long Questions</h3>
+<ol><li>Explain public/private/protected inheritance.</li><li>Compare derivation modes with examples.</li></ol>
+<h2 id="mcq">MCQ Practice</h2>
+<div class="mcq"><p class="mcq-q">1. Default inheritance in class is:</p><ul class="mcq-opt"><li data-correct="true">private</li><li data-correct="false">public</li><li data-correct="false">protected</li><li data-correct="false">none</li></ul><div class="mcq-answer">Answer: <strong>private</strong>.</div></div>
+<div class="mcq"><p class="mcq-q">2. public inheritance gives:</p><ul class="mcq-opt"><li data-correct="true">is-a relationship</li><li data-correct="false">has-a</li><li data-correct="false">uses-a</li><li data-correct="false">none</li></ul><div class="mcq-answer">Answer: <strong>is-a</strong>.</div></div>
+<div class="mcq"><p class="mcq-q">3. private inheritance makes base members:</p><ul class="mcq-opt"><li data-correct="true">private</li><li data-correct="false">public</li><li data-correct="false">protected</li><li data-correct="false">unchanged</li></ul><div class="mcq-answer">Answer: <strong>private</strong>.</div></div>
+<div class="mcq"><p class="mcq-q">4. protected inheritance makes public base members:</p><ul class="mcq-opt"><li data-correct="true">protected</li><li data-correct="false">public</li><li data-correct="false">private</li><li data-correct="false">none</li></ul><div class="mcq-answer">Answer: <strong>protected</strong>.</div></div>
+<div class="mcq"><p class="mcq-q">5. Which mode is most common?</p><ul class="mcq-opt"><li data-correct="true">public</li><li data-correct="false">private</li><li data-correct="false">protected</li><li data-correct="false">none</li></ul><div class="mcq-answer">Answer: <strong>public</strong>.</div></div>
+<h2 id="revision">Quick Revision</h2>
+<div class="box-success"><ul><li>public: is-a.</li><li>private: implemented-in-terms-of.</li><li>protected: framework.</li><li>Default: private (class).</li></ul></div>
+<div class="page-nav"><a href="../polymorphism/index.html"><span class="label">← Previous</span><span class="title">Polymorphism</span></a><a href="../aggregation-composition/index.html"><span class="label">Next →</span><span class="title">Aggregation</span></a></div>
+</main></div></div></body></html>

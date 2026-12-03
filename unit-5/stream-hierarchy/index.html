@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stream Class Hierarchy — OOP Notes</title>
+  <meta name="description" content="Stream class hierarchy in C++." />
+  <link rel="stylesheet" href="../../css/styles.css" />
+  <script defer src="../../js/main.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <a class="logo" href="../../index.html"><img src="../../assets/images/logo.jpg" alt="logo" width="32" height="32" style="border-radius:8px;" /> OOP in C++ <span>Notes</span></a>
+      <div class="header-actions">
+        <div class="search-box"><span>🔍</span><input type="search" placeholder="Search…" aria-label="Search" /></div>
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+      </div>
+    </header>
+    <div class="layout">
+      <aside class="sidebar">
+        <h4>Navigation</h4>
+        <a href="../../index.html">🏠 Home</a>
+        <div class="unit">UNIT 5 — Streams, Files &amp; Exceptions</div><h4>Topics</h4>
+        <a href="../exception-handling/index.html">5.1 Exception Handling</a>
+        <a class="active" href="../stream-hierarchy/index.html">5.2 Stream Class Hierarchy</a>
+        <a href="../stream-classes/index.html">5.3 Stream Classes</a>
+        <a href="../stream-errors/index.html">5.4 Stream Errors</a>
+        <a href="../disk-file-io/index.html">5.5 Disk File I/O</a>
+        <a href="../file-pointers/index.html">5.6 File Pointers</a>
+        <a href="../file-error-handling/index.html">5.7 Error Handling in File I/O</a>
+        <a href="../multiple-catch/index.html">5.8 Multiple Catch</a>
+        <div class="unit">LAB (NBC351)</div><h4>Programs</h4>
+        <a href="../../lab/index.html">Lab Index</a>
+
+      </aside>
+      <main class="content">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a> › <a href="../index.html">Unit 5</a> › 5.2 Stream Class Hierarchy</nav>
+        <h1>Stream Class Hierarchy</h1>
+        <div class="meta"><span class="badge">Unit 5 · Topic 5.2</span><span>⏱ 8 min read</span><span>❓ 5 MCQs</span></div>
+        <h2 id="introduction">Introduction</h2>
+        <p>C++ I/O streams form a hierarchy rooted at ios_base, with istream/ostream and fstream/stringstream derivatives.</p>
+        <h2 id="definition">Definition</h2>
+        <div class="box-highlight"><strong>Hierarchy:</strong> ios_base → ios → istream/ostream → iostream → fstream/stringstream.</div>
+        <h2 id="code-example">C++ Code Example</h2>
+        <div class="code-block"><button class="copy-btn">Copy</button><pre><code>ios_base
+  ios
+    istream  (cin)
+    ostream  (cout)
+      iostream
+        fstream
+        stringstream</code></pre></div>
+        <h2 id="questions">Important Questions</h2>
+        <h3>Short Questions</h3>
+        <ol><li>Root of stream hierarchy?</li><li>What is istream?</li><li>What is ostream?</li><li>What is fstream?</li></ol>
+        <h3>Long Questions</h3>
+        <ol><li>Explain stream class hierarchy.</li><li>Discuss ios_base.</li></ol>
+        <h2 id="mcq">MCQ Practice</h2>
+        <div class="mcq"><p class="mcq-q">1. Root class is:</p><ul class="mcq-opt">
+        <li data-correct="true">ios_base</li>
+        <li data-correct="false">iostream</li>
+        <li data-correct="false">istream</li>
+        <li data-correct="false">fstream</li>
+</ul><div class="mcq-answer">Answer: <strong>ios_base</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">2. cin is an:</p><ul class="mcq-opt">
+        <li data-correct="true">istream</li>
+        <li data-correct="false">ostream</li>
+        <li data-correct="false">fstream</li>
+        <li data-correct="false">stringstream</li>
+</ul><div class="mcq-answer">Answer: <strong>istream</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">3. cout is an:</p><ul class="mcq-opt">
+        <li data-correct="true">ostream</li>
+        <li data-correct="false">istream</li>
+        <li data-correct="false">fstream</li>
+        <li data-correct="false">None</li>
+</ul><div class="mcq-answer">Answer: <strong>ostream</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">4. fstream handles:</p><ul class="mcq-opt">
+        <li data-correct="true">Files</li>
+        <li data-correct="false">Console</li>
+        <li data-correct="false">Memory</li>
+        <li data-correct="false">None</li>
+</ul><div class="mcq-answer">Answer: <strong>Files</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">5. stringstream handles:</p><ul class="mcq-opt">
+        <li data-correct="true">Strings</li>
+        <li data-correct="false">Files</li>
+        <li data-correct="false">Console</li>
+        <li data-correct="false">None</li>
+</ul><div class="mcq-answer">Answer: <strong>Strings</strong>.</div></div>
+
+        <h2 id="revision">Quick Revision</h2>
+        <div class="box-success"><ul><li>Root: ios_base.</li><li>istream/ostream derive from ios.</li></ul></div>
+        <div class="page-nav">
+          <a href="../exception-handling/index.html"><span class="label">← Previous</span><span class="title">Exception Handling</span></a>
+          <a href="../stream-classes/index.html"><span class="label">Next →</span><span class="title">Stream Classes</span></a>
+        </div>
+      </main>
+      <aside class="toc"><h4>On this page</h4><ul>
+        <li><a href="#introduction">Introduction</a></li>
+        <li><a href="#definition">Definition</a></li>
+        <li><a href="#code-example">Code Example</a></li>
+        <li><a href="#questions">Important Questions</a></li>
+        <li><a href="#mcq">MCQ Practice</a></li>
+        <li><a href="#revision">Quick Revision</a></li>
+      </ul></aside>
+    </div>
+  </div>
+</body>
+</html>

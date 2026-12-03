@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abstract Data Types (ADT) — OOP Notes</title>
+  <meta name="description" content="Abstract Data Types in OOP." />
+  <link rel="stylesheet" href="../../css/styles.css" />
+  <script defer src="../../js/main.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <a class="logo" href="../../index.html"><img src="../../assets/images/logo.jpg" alt="logo" width="32" height="32" style="border-radius:8px;" /> OOP in C++ <span>Notes</span></a>
+      <div class="header-actions">
+        <div class="search-box"><span>🔍</span><input type="search" placeholder="Search…" aria-label="Search" /></div>
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+      </div>
+    </header>
+    <div class="layout">
+      <aside class="sidebar">
+        <h4>Navigation</h4>
+        <a href="../../index.html">🏠 Home</a>
+        <div class="unit">UNIT 2 — Classes &amp; Objects</div><h4>Topics</h4>
+        <a href="../encapsulation/index.html">2.1 Encapsulation</a>
+        <a href="../information-hiding/index.html">2.2 Information Hiding</a>
+        <a class="active" href="../adt/index.html">2.3 Abstract Data Types</a>
+        <a href="../objects-classes/index.html">2.4 Objects and Classes</a>
+        <a href="../attributes-methods/index.html">2.5 Attributes & Methods</a>
+        <a href="../class-declaration/index.html">2.6 C++ Class Declaration</a>
+        <a href="../state-identity-behavior/index.html">2.7 State, Identity, Behavior</a>
+        <a href="../constructors-destructors/index.html">2.8 Constructors & Destructors</a>
+        <a href="../instantiation/index.html">2.9 Instantiation of Objects</a>
+        <a href="../default-params/index.html">2.10 Default Parameter Values</a>
+        <a href="../garbage-collection/index.html">2.11 Garbage Collection</a>
+        <a href="../abstract-classes/index.html">2.12 Abstract Classes</a>
+        <div class="unit">LAB (NBC351)</div><h4>Programs</h4>
+        <a href="../../lab/index.html">Lab Index</a>
+
+      </aside>
+      <main class="content">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a> › <a href="../index.html">Unit 2</a> › 2.3 Abstract Data Types (ADT)</nav>
+        <h1>Abstract Data Types (ADT)</h1>
+        <div class="meta"><span class="badge">Unit 2 · Topic 2.3</span><span>⏱ 8 min read</span><span>❓ 5 MCQs</span></div>
+        <h2 id="introduction">Introduction</h2>
+        <p>An Abstract Data Type defines a data type by its behavior (operations) rather than its implementation.</p>
+        <h2 id="definition">Definition</h2>
+        <div class="box-highlight"><strong>ADT:</strong> A type defined by operations, hiding representation.</div>
+        <h2 id="code-example">C++ Code Example</h2>
+        <div class="code-block"><button class="copy-btn">Copy</button><pre><code>class Stack {
+    int arr[100]; int top;
+public:
+    void push(int x){ arr[++top]=x; }
+    int pop(){ return arr[top--]; }
+};</code></pre></div>
+        <h2 id="questions">Important Questions</h2>
+        <h3>Short Questions</h3>
+        <ol><li>Define ADT.</li><li>Give examples of ADT.</li><li>ADT vs data structure?</li><li>Why use ADT?</li></ol>
+        <h3>Long Questions</h3>
+        <ol><li>Explain ADT with stack example.</li><li>Discuss benefits of ADT.</li></ol>
+        <h2 id="mcq">MCQ Practice</h2>
+        <div class="mcq"><p class="mcq-q">1. ADT is defined by:</p><ul class="mcq-opt">
+        <li data-correct="true">Operations/behavior</li>
+        <li data-correct="false">Implementation</li>
+        <li data-correct="false">Memory layout</li>
+        <li data-correct="false">Compiler</li>
+</ul><div class="mcq-answer">Answer: <strong>Operations/behavior</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">2. Stack is an:</p><ul class="mcq-opt">
+        <li data-correct="true">ADT</li>
+        <li data-correct="false">Operator</li>
+        <li data-correct="false">Keyword</li>
+        <li data-correct="false">Macro</li>
+</ul><div class="mcq-answer">Answer: <strong>ADT</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">3. ADT hides:</p><ul class="mcq-opt">
+        <li data-correct="true">Representation</li>
+        <li data-correct="false">Operations</li>
+        <li data-correct="false">Interface</li>
+        <li data-correct="false">Name</li>
+</ul><div class="mcq-answer">Answer: <strong>Representation</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">4. Which is an ADT?</p><ul class="mcq-opt">
+        <li data-correct="true">Queue</li>
+        <li data-correct="false">int</li>
+        <li data-correct="false">char</li>
+        <li data-correct="false">float</li>
+</ul><div class="mcq-answer">Answer: <strong>Queue</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">5. ADT promotes:</p><ul class="mcq-opt">
+        <li data-correct="true">Abstraction</li>
+        <li data-correct="false">Speed only</li>
+        <li data-correct="false">Memory only</li>
+        <li data-correct="false">None</li>
+</ul><div class="mcq-answer">Answer: <strong>Abstraction</strong>.</div></div>
+
+        <h2 id="revision">Quick Revision</h2>
+        <div class="box-success"><ul><li>ADT = behavior, not implementation.</li><li>Examples: stack, queue, list.</li></ul></div>
+        <div class="page-nav">
+          <a href="../information-hiding/index.html"><span class="label">← Previous</span><span class="title">Information Hiding</span></a>
+          <a href="../objects-classes/index.html"><span class="label">Next →</span><span class="title">Objects and Classes</span></a>
+        </div>
+      </main>
+      <aside class="toc"><h4>On this page</h4><ul>
+        <li><a href="#introduction">Introduction</a></li>
+        <li><a href="#definition">Definition</a></li>
+        <li><a href="#code-example">Code Example</a></li>
+        <li><a href="#questions">Important Questions</a></li>
+        <li><a href="#mcq">MCQ Practice</a></li>
+        <li><a href="#revision">Quick Revision</a></li>
+      </ul></aside>
+    </div>
+  </div>
+</body>
+</html>

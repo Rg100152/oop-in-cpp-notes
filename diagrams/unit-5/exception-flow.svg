@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <text x="400" y="40" text-anchor="middle" font-family="Verdana" font-size="22" font-weight="bold" fill="#2563eb">Exception Handling Flow (try / throw / catch)</text>
+  <rect x="300" y="70" width="200" height="40" rx="6" fill="#eef2ff" stroke="#2563eb"/>
+  <text x="400" y="95" text-anchor="middle" font-family="Verdana" font-size="13" font-weight="bold" fill="#1e40af">try block</text>
+  <line x1="400" y1="110" x2="400" y2="150" stroke="#6b7280" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="300" y="150" width="200" height="40" rx="6" fill="#fef3c7" stroke="#f59e0b"/>
+  <text x="400" y="175" text-anchor="middle" font-family="Verdana" font-size="13" font-weight="bold" fill="#92400e">throw exception</text>
+  <line x1="400" y1="190" x2="400" y2="230" stroke="#6b7280" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="300" y="230" width="200" height="40" rx="6" fill="#ecfdf5" stroke="#10b981"/>
+  <text x="400" y="255" text-anchor="middle" font-family="Verdana" font-size="13" font-weight="bold" fill="#065f46">catch handler</text>
+  <line x1="400" y1="270" x2="400" y2="310" stroke="#6b7280" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="300" y="310" width="200" height="40" rx="6" fill="#eef2ff" stroke="#2563eb"/>
+  <text x="400" y="335" text-anchor="middle" font-family="Verdana" font-size="13" font-weight="bold" fill="#1e40af">resume / terminate</text>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#6b7280"/></marker></defs>
+  <text x="520" y="175" font-family="Verdana" font-size="12" fill="#6b7280">on failure</text>
+  <text x="400" y="390" text-anchor="middle" font-family="Verdana" font-size="13" fill="#6b7280">Multiple catch blocks: catch(int), catch(float), catch(char), catch(...)</text>
+  <text x="400" y="410" text-anchor="middle" font-family="Verdana" font-size="13" fill="#6b7280">try defines the boundary; throw raises; catch handles.</text>
+  <text x="400" y="460" text-anchor="middle" font-family="Verdana" font-size="12" fill="#6b7280">Fig: Control flows from try → throw → catch → resume.</text>
+</svg>

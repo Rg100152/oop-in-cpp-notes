@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lab P10 — Demonstrate compile-time polymorphism. (NBC351)</title>
+  <meta name="description" content="NBC351 Lab Program 10: Demonstrate compile-time polymorphism.. Code, explanation and MCQs." />
+  <link rel="stylesheet" href="../../css/styles.css" />
+  <script defer src="../../js/main.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <a class="logo" href="../../index.html"><img src="../../assets/images/logo.jpg" alt="OOP in C++ Notes logo" width="32" height="32" style="border-radius:8px;" /> OOP in C++ <span>Notes</span></a>
+      <div class="header-actions">
+        <div class="search-box"><span>🔍</span><input type="search" placeholder="Search…" aria-label="Search" /></div>
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+      </div>
+    </header>
+    <div class="layout">
+      <aside class="sidebar">
+        <h4>Navigation</h4>
+        <a href="../../index.html">🏠 Home</a>
+        <a href="../index.html">🧪 Lab Index</a>
+        <div class="unit">LAB (NBC351)</div>
+        <h4>Programs</h4>
+        <a href="../program-01/index.html">P1. Functions</a>
+        <a href="../program-02/index.html">P2. Default Arguments</a>
+        <a href="../program-03/index.html">P3. Call by Value/Address/Reference</a>
+        <a href="../program-04/index.html">P4. Objects, Members, Constructors</a>
+        <a href="../program-05/index.html">P5. Classes with Primitive Members</a>
+        <a href="../program-06/index.html">P6. Classes with Arrays</a>
+        <a href="../program-07/index.html">P7. Classes with Pointers</a>
+        <a href="../program-08/index.html">P8. Constant Data Members</a>
+        <a href="../program-09/index.html">P9. Static Member Functions</a>
+        <a class="active" href="../program-10/index.html">P10. Compile-time Polymorphism</a>
+        <a href="../program-11/index.html">P11. Operator Overloading</a>
+        <a href="../program-12/index.html">P12. Function Overloading</a>
+        <a href="../program-13/index.html">P13. Run-time Polymorphism</a>
+        <a href="../program-14/index.html">P14. Inheritance</a>
+        <a href="../program-15/index.html">P15. Virtual Functions</a>
+        <a href="../program-16/index.html">P16. Virtual Base Classes</a>
+        <a href="../program-17/index.html">P17. Templates</a>
+        <a href="../program-18/index.html">P18. File Handling</a>
+        <a href="../program-19/index.html">P19. Sequential File Access</a>
+        <a href="../program-20/index.html">P20. Random File Access</a>
+
+      </aside>
+      <main class="content">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a> › <a href="../index.html">Lab</a> › Program 10</nav>
+        <h1>Lab P10 — Demonstrate compile-time polymorphism.</h1>
+        <div class="meta"><span class="badge">NBC351 · Program 10</span><span>⏱ 8 min read</span><span>❓ 5 MCQs</span></div>
+        <h2 id="aim">Aim</h2>
+        <div class="box-highlight"><strong>Aim:</strong> Demonstrate compile-time polymorphism (overloading).</div>
+        <h2 id="theory">Theory</h2>
+        <p>Demonstrate compile-time polymorphism (overloading).</p>
+        <h2 id="code">C++ Program</h2>
+        <div class="code-block"><button class="copy-btn">Copy</button><pre><code>#include <iostream>
+using namespace std;
+class Print {
+public:
+    void show(int x){ cout<<"int: "<<x<<"\n"; }
+    void show(double x){ cout<<"double: "<<x<<"\n"; }
+    void show(string s){ cout<<"string: "<<s<<"\n"; }
+};
+int main(){ Print p; p.show(5); p.show(3.14); p.show("hi"); return 0; }</code></pre></div>
+        <h2 id="output">Expected Output</h2>
+        <div class="code-block"><pre><code>int: 5
+double: 3.14
+string: hi</code></pre></div>
+        <h2 id="explanation">Explanation</h2>
+        <ul><li>show() overloaded by parameter type.</li><li>Resolved at compile time.</li></ul>
+        <h2 id="questions">Viva / Important Questions</h2>
+        <h3>Short Questions</h3>
+        <ol><li>What is compile-time polymorphism?</li><li>How overloading resolved?</li></ol>
+        <h3>Long Questions</h3>
+        <ol><li>Explain the program in detail.</li><li>Discuss key concepts demonstrated.</li></ol>
+        <h2 id="mcq">MCQ Practice</h2>
+        <div class="mcq">
+          <p class="mcq-q">1. Compile-time polymorphism via:</p>
+          <ul class="mcq-opt">
+            <li data-correct="true">Overloading</li>
+            <li data-correct="false">Virtual functions</li>
+            <li data-correct="false">Inheritance</li>
+            <li data-correct="false">Templates</li>
+          </ul>
+          <div class="mcq-answer">Answer: <strong>Overloading</strong>.</div>
+        </div>
+        <div class="mcq">
+          <p class="mcq-q">2. Resolution at:</p>
+          <ul class="mcq-opt">
+            <li data-correct="true">Compile time</li>
+            <li data-correct="false">Run time</li>
+            <li data-correct="false">Link time</li>
+            <li data-correct="false">Never</li>
+          </ul>
+          <div class="mcq-answer">Answer: <strong>Compile time</strong>.</div>
+        </div>
+        <div class="mcq">
+          <p class="mcq-q">3. Overloading based on:</p>
+          <ul class="mcq-opt">
+            <li data-correct="true">Param types</li>
+            <li data-correct="false">Return type only</li>
+            <li data-correct="false">Name</li>
+            <li data-correct="false">Access</li>
+          </ul>
+          <div class="mcq-answer">Answer: <strong>Param types</strong>.</div>
+        </div>
+        <div class="mcq">
+          <p class="mcq-q">4. Also called:</p>
+          <ul class="mcq-opt">
+            <li data-correct="true">Static binding</li>
+            <li data-correct="false">Dynamic binding</li>
+            <li data-correct="false">Late binding</li>
+            <li data-correct="false">None</li>
+          </ul>
+          <div class="mcq-answer">Answer: <strong>Static binding</strong>.</div>
+        </div>
+        <div class="mcq">
+          <p class="mcq-q">5. Virtual functions give:</p>
+          <ul class="mcq-opt">
+            <li data-correct="true">Run-time polymorphism</li>
+            <li data-correct="false">Compile-time</li>
+            <li data-correct="false">None</li>
+            <li data-correct="false">Both</li>
+          </ul>
+          <div class="mcq-answer">Answer: <strong>Run-time polymorphism</strong>.</div>
+        </div>
+
+        <h2 id="revision">Quick Revision</h2>
+        <div class="box-success"><ul><li>Overloading = compile-time polymorphism.</li><li>Static binding.</li></ul></div>
+        <div class="page-nav">
+          <a href="../program-09/index.html"><span class="label">← Previous</span><span class="title">P9. P9. Static Member Functions</span></a>
+          <a href="../program-11/index.html"><span class="label">Next →</span><span class="title">P11. P11. Operator Overloading</span></a>
+        </div>
+      </main>
+      <aside class="toc"><h4>On this page</h4><ul>
+        <li><a href="#aim">Aim</a></li>
+        <li><a href="#theory">Theory</a></li>
+        <li><a href="#code">Program</a></li>
+        <li><a href="#output">Output</a></li>
+        <li><a href="#explanation">Explanation</a></li>
+        <li><a href="#questions">Viva Qs</a></li>
+        <li><a href="#mcq">MCQ Practice</a></li>
+        <li><a href="#revision">Quick Revision</a></li>
+      </ul></aside>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Default Parameter Values — OOP Notes</title>
+  <meta name="description" content="Default parameter values in C++." />
+  <link rel="stylesheet" href="../../css/styles.css" />
+  <script defer src="../../js/main.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <a class="logo" href="../../index.html"><img src="../../assets/images/logo.jpg" alt="logo" width="32" height="32" style="border-radius:8px;" /> OOP in C++ <span>Notes</span></a>
+      <div class="header-actions">
+        <div class="search-box"><span>🔍</span><input type="search" placeholder="Search…" aria-label="Search" /></div>
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+      </div>
+    </header>
+    <div class="layout">
+      <aside class="sidebar">
+        <h4>Navigation</h4>
+        <a href="../../index.html">🏠 Home</a>
+        <div class="unit">UNIT 2 — Classes &amp; Objects</div><h4>Topics</h4>
+        <a href="../encapsulation/index.html">2.1 Encapsulation</a>
+        <a href="../information-hiding/index.html">2.2 Information Hiding</a>
+        <a href="../adt/index.html">2.3 Abstract Data Types</a>
+        <a href="../objects-classes/index.html">2.4 Objects and Classes</a>
+        <a href="../attributes-methods/index.html">2.5 Attributes & Methods</a>
+        <a href="../class-declaration/index.html">2.6 C++ Class Declaration</a>
+        <a href="../state-identity-behavior/index.html">2.7 State, Identity, Behavior</a>
+        <a href="../constructors-destructors/index.html">2.8 Constructors & Destructors</a>
+        <a href="../instantiation/index.html">2.9 Instantiation of Objects</a>
+        <a class="active" href="../default-params/index.html">2.10 Default Parameter Values</a>
+        <a href="../garbage-collection/index.html">2.11 Garbage Collection</a>
+        <a href="../abstract-classes/index.html">2.12 Abstract Classes</a>
+        <div class="unit">LAB (NBC351)</div><h4>Programs</h4>
+        <a href="../../lab/index.html">Lab Index</a>
+
+      </aside>
+      <main class="content">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a> › <a href="../index.html">Unit 2</a> › 2.10 Default Parameter Values</nav>
+        <h1>Default Parameter Values</h1>
+        <div class="meta"><span class="badge">Unit 2 · Topic 2.10</span><span>⏱ 8 min read</span><span>❓ 5 MCQs</span></div>
+        <h2 id="introduction">Introduction</h2>
+        <p>Default parameter values allow function parameters to have default values used when arguments are omitted.</p>
+        <h2 id="definition">Definition</h2>
+        <div class="box-highlight"><strong>Default parameter:</strong> parameter with a default value.</div>
+        <h2 id="code-example">C++ Code Example</h2>
+        <div class="code-block"><button class="copy-btn">Copy</button><pre><code>void greet(string name="Guest"){ cout<<"Hello "<<name; }
+int main(){ greet(); greet("Ravi"); }</code></pre></div>
+        <h2 id="questions">Important Questions</h2>
+        <h3>Short Questions</h3>
+        <ol><li>What is default parameter?</li><li>Syntax of default param?</li><li>Where must defaults be?</li><li>Can constructor have defaults?</li></ol>
+        <h3>Long Questions</h3>
+        <ol><li>Explain default parameters with example.</li><li>Discuss rules of default params.</li></ol>
+        <h2 id="mcq">MCQ Practice</h2>
+        <div class="mcq"><p class="mcq-q">1. Default params are specified:</p><ul class="mcq-opt">
+        <li data-correct="true">In function declaration</li>
+        <li data-correct="false">In call</li>
+        <li data-correct="false">In definition only</li>
+        <li data-correct="false">Never</li>
+</ul><div class="mcq-answer">Answer: <strong>In function declaration</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">2. Defaults must be:</p><ul class="mcq-opt">
+        <li data-correct="true">Trailing parameters</li>
+        <li data-correct="false">Leading parameters</li>
+        <li data-correct="false">Any</li>
+        <li data-correct="false">None</li>
+</ul><div class="mcq-answer">Answer: <strong>Trailing parameters</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">3. Default param allows:</p><ul class="mcq-opt">
+        <li data-correct="true">Omitting argument</li>
+        <li data-correct="false">Forcing argument</li>
+        <li data-correct="false">Nothing</li>
+        <li data-correct="false">Error</li>
+</ul><div class="mcq-answer">Answer: <strong>Omitting argument</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">4. Constructor can have:</p><ul class="mcq-opt">
+        <li data-correct="true">Default params</li>
+        <li data-correct="false">No params only</li>
+        <li data-correct="false">Return type</li>
+        <li data-correct="false">None</li>
+</ul><div class="mcq-answer">Answer: <strong>Default params</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">5. Default value type must match:</p><ul class="mcq-opt">
+        <li data-correct="true">Parameter type</li>
+        <li data-correct="false">Return type</li>
+        <li data-correct="false">Class type</li>
+        <li data-correct="false">None</li>
+</ul><div class="mcq-answer">Answer: <strong>Parameter type</strong>.</div></div>
+
+        <h2 id="revision">Quick Revision</h2>
+        <div class="box-success"><ul><li>Defaults must be trailing.</li><li>Allows flexible calls.</li></ul></div>
+        <div class="page-nav">
+          <a href="../instantiation/index.html"><span class="label">← Previous</span><span class="title">Instantiation of Objects</span></a>
+          <a href="../garbage-collection/index.html"><span class="label">Next →</span><span class="title">Garbage Collection</span></a>
+        </div>
+      </main>
+      <aside class="toc"><h4>On this page</h4><ul>
+        <li><a href="#introduction">Introduction</a></li>
+        <li><a href="#definition">Definition</a></li>
+        <li><a href="#code-example">Code Example</a></li>
+        <li><a href="#questions">Important Questions</a></li>
+        <li><a href="#mcq">MCQ Practice</a></li>
+        <li><a href="#revision">Quick Revision</a></li>
+      </ul></aside>
+    </div>
+  </div>
+</body>
+</html>

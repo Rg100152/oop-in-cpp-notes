@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Attributes and Methods — OOP Notes</title>
+  <meta name="description" content="Attributes and methods in C++ classes." />
+  <link rel="stylesheet" href="../../css/styles.css" />
+  <script defer src="../../js/main.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <a class="logo" href="../../index.html"><img src="../../assets/images/logo.jpg" alt="logo" width="32" height="32" style="border-radius:8px;" /> OOP in C++ <span>Notes</span></a>
+      <div class="header-actions">
+        <div class="search-box"><span>🔍</span><input type="search" placeholder="Search…" aria-label="Search" /></div>
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+      </div>
+    </header>
+    <div class="layout">
+      <aside class="sidebar">
+        <h4>Navigation</h4>
+        <a href="../../index.html">🏠 Home</a>
+        <div class="unit">UNIT 2 — Classes &amp; Objects</div><h4>Topics</h4>
+        <a href="../encapsulation/index.html">2.1 Encapsulation</a>
+        <a href="../information-hiding/index.html">2.2 Information Hiding</a>
+        <a href="../adt/index.html">2.3 Abstract Data Types</a>
+        <a href="../objects-classes/index.html">2.4 Objects and Classes</a>
+        <a class="active" href="../attributes-methods/index.html">2.5 Attributes & Methods</a>
+        <a href="../class-declaration/index.html">2.6 C++ Class Declaration</a>
+        <a href="../state-identity-behavior/index.html">2.7 State, Identity, Behavior</a>
+        <a href="../constructors-destructors/index.html">2.8 Constructors & Destructors</a>
+        <a href="../instantiation/index.html">2.9 Instantiation of Objects</a>
+        <a href="../default-params/index.html">2.10 Default Parameter Values</a>
+        <a href="../garbage-collection/index.html">2.11 Garbage Collection</a>
+        <a href="../abstract-classes/index.html">2.12 Abstract Classes</a>
+        <div class="unit">LAB (NBC351)</div><h4>Programs</h4>
+        <a href="../../lab/index.html">Lab Index</a>
+
+      </aside>
+      <main class="content">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a> › <a href="../index.html">Unit 2</a> › 2.5 Attributes and Methods</nav>
+        <h1>Attributes and Methods</h1>
+        <div class="meta"><span class="badge">Unit 2 · Topic 2.5</span><span>⏱ 8 min read</span><span>❓ 5 MCQs</span></div>
+        <h2 id="introduction">Introduction</h2>
+        <p>Attributes (data members) store state; methods (member functions) define behavior of an object.</p>
+        <h2 id="definition">Definition</h2>
+        <div class="box-highlight"><strong>Attributes:</strong> data members. <strong>Methods:</strong> member functions.</div>
+        <h2 id="code-example">C++ Code Example</h2>
+        <div class="code-block"><button class="copy-btn">Copy</button><pre><code>class Car {
+    string color; int speed; // attributes
+public:
+    void accelerate(){ speed+=10; } // method
+    void show(){ cout<<color<<speed; }
+};</code></pre></div>
+        <h2 id="questions">Important Questions</h2>
+        <h3>Short Questions</h3>
+        <ol><li>Define attribute.</li><li>Define method.</li><li>Difference attribute vs method?</li><li>What is data member?</li></ol>
+        <h3>Long Questions</h3>
+        <ol><li>Explain attributes and methods with example.</li><li>Discuss role of methods.</li></ol>
+        <h2 id="mcq">MCQ Practice</h2>
+        <div class="mcq"><p class="mcq-q">1. Attributes are:</p><ul class="mcq-opt">
+        <li data-correct="true">Data members</li>
+        <li data-correct="false">Member functions</li>
+        <li data-correct="false">Classes</li>
+        <li data-correct="false">Objects</li>
+</ul><div class="mcq-answer">Answer: <strong>Data members</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">2. Methods are:</p><ul class="mcq-opt">
+        <li data-correct="true">Member functions</li>
+        <li data-correct="false">Data members</li>
+        <li data-correct="false">Variables</li>
+        <li data-correct="false">Macros</li>
+</ul><div class="mcq-answer">Answer: <strong>Member functions</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">3. Attributes store:</p><ul class="mcq-opt">
+        <li data-correct="true">State</li>
+        <li data-correct="false">Behavior</li>
+        <li data-correct="false">Code</li>
+        <li data-correct="false">Nothing</li>
+</ul><div class="mcq-answer">Answer: <strong>State</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">4. Methods define:</p><ul class="mcq-opt">
+        <li data-correct="true">Behavior</li>
+        <li data-correct="false">State</li>
+        <li data-correct="false">Memory</li>
+        <li data-correct="false">Type</li>
+</ul><div class="mcq-answer">Answer: <strong>Behavior</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">5. Member function declared inside class is:</p><ul class="mcq-opt">
+        <li data-correct="true">Method</li>
+        <li data-correct="false">Attribute</li>
+        <li data-correct="false">Object</li>
+        <li data-correct="false">Class</li>
+</ul><div class="mcq-answer">Answer: <strong>Method</strong>.</div></div>
+
+        <h2 id="revision">Quick Revision</h2>
+        <div class="box-success"><ul><li>Attributes = state; Methods = behavior.</li></ul></div>
+        <div class="page-nav">
+          <a href="../objects-classes/index.html"><span class="label">← Previous</span><span class="title">Objects and Classes</span></a>
+          <a href="../class-declaration/index.html"><span class="label">Next →</span><span class="title">C++ Class Declaration</span></a>
+        </div>
+      </main>
+      <aside class="toc"><h4>On this page</h4><ul>
+        <li><a href="#introduction">Introduction</a></li>
+        <li><a href="#definition">Definition</a></li>
+        <li><a href="#code-example">Code Example</a></li>
+        <li><a href="#questions">Important Questions</a></li>
+        <li><a href="#mcq">MCQ Practice</a></li>
+        <li><a href="#revision">Quick Revision</a></li>
+      </ul></aside>
+    </div>
+  </div>
+</body>
+</html>

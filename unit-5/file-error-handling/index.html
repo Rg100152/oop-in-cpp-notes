@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Error Handling in File I/O — OOP Notes</title>
+  <meta name="description" content="Error handling in file I/O." />
+  <link rel="stylesheet" href="../../css/styles.css" />
+  <script defer src="../../js/main.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <a class="logo" href="../../index.html"><img src="../../assets/images/logo.jpg" alt="logo" width="32" height="32" style="border-radius:8px;" /> OOP in C++ <span>Notes</span></a>
+      <div class="header-actions">
+        <div class="search-box"><span>🔍</span><input type="search" placeholder="Search…" aria-label="Search" /></div>
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+      </div>
+    </header>
+    <div class="layout">
+      <aside class="sidebar">
+        <h4>Navigation</h4>
+        <a href="../../index.html">🏠 Home</a>
+        <div class="unit">UNIT 5 — Streams, Files &amp; Exceptions</div><h4>Topics</h4>
+        <a href="../exception-handling/index.html">5.1 Exception Handling</a>
+        <a href="../stream-hierarchy/index.html">5.2 Stream Class Hierarchy</a>
+        <a href="../stream-classes/index.html">5.3 Stream Classes</a>
+        <a href="../stream-errors/index.html">5.4 Stream Errors</a>
+        <a href="../disk-file-io/index.html">5.5 Disk File I/O</a>
+        <a href="../file-pointers/index.html">5.6 File Pointers</a>
+        <a class="active" href="../file-error-handling/index.html">5.7 Error Handling in File I/O</a>
+        <a href="../multiple-catch/index.html">5.8 Multiple Catch</a>
+        <div class="unit">LAB (NBC351)</div><h4>Programs</h4>
+        <a href="../../lab/index.html">Lab Index</a>
+
+      </aside>
+      <main class="content">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a> › <a href="../index.html">Unit 5</a> › 5.7 Error Handling in File I/O</nav>
+        <h1>Error Handling in File I/O</h1>
+        <div class="meta"><span class="badge">Unit 5 · Topic 5.7</span><span>⏱ 8 min read</span><span>❓ 5 MCQs</span></div>
+        <h2 id="introduction">Introduction</h2>
+        <p>Handle file errors by checking open success, state flags, and using exceptions if needed.</p>
+        <h2 id="definition">Definition</h2>
+        <div class="box-highlight"><strong>File Error Handling:</strong> check open success and stream state.</div>
+        <h2 id="code-example">C++ Code Example</h2>
+        <div class="code-block"><button class="copy-btn">Copy</button><pre><code>#include <fstream>
+#include <iostream>
+using namespace std;
+int main(){
+    ifstream f("missing.txt");
+    if(!f){ cerr<<"Cannot open file\n"; return 1; }
+    if(f.fail()){ cerr<<"Read error\n"; }
+}</code></pre></div>
+        <h2 id="questions">Important Questions</h2>
+        <h3>Short Questions</h3>
+        <ol><li>How to detect open failure?</li><li>How to handle read errors?</li><li>What is cerr?</li><li>Should we close on error?</li></ol>
+        <h3>Long Questions</h3>
+        <ol><li>Explain file error handling.</li><li>Discuss checking stream state.</li></ol>
+        <h2 id="mcq">MCQ Practice</h2>
+        <div class="mcq"><p class="mcq-q">1. Open failure detected by:</p><ul class="mcq-opt">
+        <li data-correct="true">if(!f)</li>
+        <li data-correct="false">if(f)</li>
+        <li data-correct="false">always</li>
+        <li data-correct="false">never</li>
+</ul><div class="mcq-answer">Answer: <strong>if(!f)</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">2. cerr is:</p><ul class="mcq-opt">
+        <li data-correct="true">Error output stream</li>
+        <li data-correct="false">Input stream</li>
+        <li data-correct="false">File stream</li>
+        <li data-correct="false">None</li>
+</ul><div class="mcq-answer">Answer: <strong>Error output stream</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">3. On failure, should:</p><ul class="mcq-opt">
+        <li data-correct="true">Handle and exit/close</li>
+        <li data-correct="false">Ignore</li>
+        <li data-correct="false">Continue</li>
+        <li data-correct="false">None</li>
+</ul><div class="mcq-answer">Answer: <strong>Handle and exit/close</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">4. fail() indicates:</p><ul class="mcq-opt">
+        <li data-correct="true">Logical failure</li>
+        <li data-correct="false">Success</li>
+        <li data-correct="false">EOF only</li>
+        <li data-correct="false">Good</li>
+</ul><div class="mcq-answer">Answer: <strong>Logical failure</strong>.</div></div>
+        <div class="mcq"><p class="mcq-q">5. Good practice:</p><ul class="mcq-opt">
+        <li data-correct="true">Check before use</li>
+        <li data-correct="false">Ignore errors</li>
+        <li data-correct="false">Assume success</li>
+        <li data-correct="false">None</li>
+</ul><div class="mcq-answer">Answer: <strong>Check before use</strong>.</div></div>
+
+        <h2 id="revision">Quick Revision</h2>
+        <div class="box-success"><ul><li>Check open success first.</li><li>Use cerr for errors.</li></ul></div>
+        <div class="page-nav">
+          <a href="../file-pointers/index.html"><span class="label">← Previous</span><span class="title">File Pointers</span></a>
+          <a href="../multiple-catch/index.html"><span class="label">Next →</span><span class="title">Multiple Catch</span></a>
+        </div>
+      </main>
+      <aside class="toc"><h4>On this page</h4><ul>
+        <li><a href="#introduction">Introduction</a></li>
+        <li><a href="#definition">Definition</a></li>
+        <li><a href="#code-example">Code Example</a></li>
+        <li><a href="#questions">Important Questions</a></li>
+        <li><a href="#mcq">MCQ Practice</a></li>
+        <li><a href="#revision">Quick Revision</a></li>
+      </ul></aside>
+    </div>
+  </div>
+</body>
+</html>

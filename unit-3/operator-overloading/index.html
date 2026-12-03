@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"/><title>Operator Overloading</title><link rel="stylesheet" href="../../css/styles.css"/><script defer src="../../js/main.js"></script></head><body>
+<div class="app"><header class="header"><a class="logo" href="../../index.html">OOP in C++ Notes</a></header>
+<main class="content">
+<nav class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../index.html">Unit 3</a> › Operator Overloading</nav>
+<h1>Operator Overloading</h1>
+<div class="meta"><span class="badge">Unit 3 · Topic 3.5</span></div>
+<h2 id="introduction">Introduction</h2><p>Operator overloading allows operators (+, -, *, etc.) to work with user-defined types (classes).</p>
+<h2 id="definition">Definition</h2><div class="box-highlight"><strong>Operator overloading:</strong> giving special meaning to an operator for a class.</div>
+<h2 id="code-example">Code Example</h2><div class="code-block"><pre><code>class Complex {
+    int r,i;
+public:
+    Complex(int a,int b):r(a),i(b){}
+    Complex operator+(Complex c){ return Complex(r+c.r, i+c.i); }
+    void show(){ cout&lt;&lt;r&lt;&lt;"+" &lt;&lt;i&lt;&lt;"i"; }
+};
+int main(){ Complex a(1,2),b(3,4); Complex c=a+b; c.show(); }</code></pre></div>
+<h2 id="mcq">MCQ Practice</h2>
+<div class="mcq"><p class="mcq-q">1. Operator overloading is:</p><ul class="mcq-opt"><li data-correct="true">Compile-time polymorphism</li><li data-correct="false">Run-time polymorphism</li><li data-correct="false">Inheritance</li><li data-correct="false">None</li></ul><div class="mcq-answer">Answer: <strong>compile-time</strong>.</div></div>
+<div class="mcq"><p class="mcq-q">2. Which cannot be overloaded?</p><ul class="mcq-opt"><li data-correct="true">:: (scope resolution)</li><li data-correct="false">+</li><li data-correct="false">-</li><li data-correct="false">[]</li></ul><div class="mcq-answer">Answer: <strong>::</strong>.</div></div>
+<div class="mcq"><p class="mcq-q">3. Overloaded operators must have:</p><ul class="mcq-opt"><li data-correct="true">At least one user-defined operand</li><li data-correct="false">Both built-in</li><li data-correct="false">No operands</li><li data-correct="false">None</li></ul><div class="mcq-answer">Answer: <strong>user-defined operand</strong>.</div></div>
+<div class="mcq"><p class="mcq-q">4. Operator overloading improves:</p><ul class="mcq-opt"><li data-correct="true">Readability</li><li data-correct="false">Speed</li><li data-correct="false">Memory</li><li data-correct="false">None</li></ul><div class="mcq-answer">Answer: <strong>readability</strong>.</div></div>
+<div class="mcq"><p class="mcq-q">5. Friend functions can overload operators:</p><ul class="mcq-opt"><li data-correct="true">Yes</li><li data-correct="false">No</li><li data-correct="false">Only +</li><li data-correct="false">Only -</li></ul><div class="mcq-answer">Answer: <strong>yes</strong>.</div></div>
+<h2 id="revision">Quick Revision</h2>
+<div class="box-success"><ul><li>Overload operators for classes.</li><li>Compile-time polymorphism.</li><li>Cannot overload ::, ., .*, sizeof.</li></ul></div>
+<div class="page-nav"><a href="../aggregation-composition/index.html"><span class="label">← Previous</span><span class="title">Aggregation</span></a><a href="../parametric-polymorphism/index.html"><span class="label">Next →</span><span class="title">Parametric Polymorphism</span></a></div>
+</main></div></body></html>

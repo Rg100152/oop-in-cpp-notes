@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"/><title>Aggregation &amp; Composition</title><link rel="stylesheet" href="../../css/styles.css"/><script defer src="../../js/main.js"></script></head><body>
+<div class="app"><header class="header"><a class="logo" href="../../index.html">OOP in C++ Notes</a></header>
+<main class="content">
+<nav class="breadcrumb"><a href="../../index.html">Home</a> › <a href="../index.html">Unit 3</a> › Aggregation &amp; Composition</nav>
+<h1>Aggregation &amp; Composition</h1>
+<div class="meta"><span class="badge">Unit 3 · Topic 3.4</span></div>
+<h2 id="introduction">Introduction</h2><p>Aggregation and composition are "has-a" relationships. Aggregation: weak ownership (parts can exist independently). Composition: strong ownership (parts die with whole).</p>
+<h2 id="definition">Definition</h2><div class="box-highlight"><strong>Aggregation:</strong> has-a, parts independent. <strong>Composition:</strong> has-a, parts dependent.</div>
+<h2 id="code-example">Code Example</h2><div class="code-block"><pre><code>// Composition
+class Engine {};
+class Car { Engine e; };  // Engine dies with Car
+// Aggregation
+class Department { vector&lt;Employee*&gt; staff; };  // employees independent
+<h2 id="mcq">MCQ Practice</h2>
+<div class="mcq"><p class="mcq-q">1. Composition is:</p><ul class="mcq-opt"><li data-correct="true">Strong ownership</li><li data-correct="false">Weak ownership</li><li data-correct="false">Inheritance</li><li data-correct="false">Polymorphism</li></ul><div class="mcq-answer">Answer: <strong>strong</strong>.</div></div>
+<div class="mcq"><p class="mcq-q">2. Aggregation is:</p><ul class="mcq-opt"><li data-correct="true">Weak ownership</li><li data-correct="false">Strong ownership</li><li data-correct="false">Inheritance</li><li data-correct="false">None</li></ul><div class="mcq-answer">Answer: <strong>weak</strong>.</div></div>
+<div class="mcq"><p class="mcq-q">3. Both are:</p><ul class="mcq-opt"><li data-correct="true">has-a relationships</li><li data-correct="false">is-a</li><li data-correct="false">uses-a only</li><li data-correct="false">none</li></ul><div class="mcq-answer">Answer: <strong>has-a</strong>.</div></div>
+<div class="mcq"><p class="mcq-q">4. In composition, parts:</p><ul class="mcq-opt"><li data-correct="true">Die with whole</li><li data-correct="false">Survive</li><li data-correct="false">Are shared</li><li data-correct="false">None</li></ul><div class="mcq-answer">Answer: <strong>die with whole</strong>.</div></div>
+<div class="mcq"><p class="mcq-q">5. Aggregation uses:</p><ul class="mcq-opt"><li data-correct="true">Pointers/references</li><li data-correct="false">Direct objects only</li><li data-correct="false">Inheritance</li><li data-correct="false">Templates</li></ul><div class="mcq-answer">Answer: <strong>pointers/references</strong>.</div></div>
+<h2 id="revision">Quick Revision</h2>
+<div class="box-success"><ul><li>Aggregation: weak has-a.</li><li>Composition: strong has-a.</li><li>Both reuse via composition.</li></ul></div>
+<div class="page-nav"><a href="../derivation-modes/index.html"><span class="label">← Previous</span><span class="title">Derivation Modes</span></a><a href="../operator-overloading/index.html"><span class="label">Next →</span><span class="title">Operator Overloading</span></a></div>
+</main></div></body></html>
