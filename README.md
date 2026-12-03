@@ -1,5 +1,15 @@
 # 🎓 OOP in C++ Notes — VBSPU BCA (NEP 2020)
 
+<p align="center">
+  <img src="assets/images/banner.jpg" alt="OOP in C++ Notes banner" width="100%" />
+</p>
+
+<p align="center">
+  <img src="assets/images/logo.jpg" alt="OOP in C++ Notes logo" width="80" />
+  &nbsp;&nbsp;
+  <strong>For VBSPU BCA Students · NEP 2020 · NBC301 & NBC351</strong>
+</p>
+
 > Complete, free, static study website for **NBC301 (OOP in C++)** theory + **NBC351 (OOP Lab)** programs.
 > Built for **VBSPU BCA students** following the NEP 2020 syllabus.
 
@@ -32,6 +42,13 @@
 ## 🧪 Lab Programs (NBC351)
 
 20 programs: Functions → Default Args → Call by Value/Address/Reference → Objects & Constructors → Classes with Primitive/Array/Pointer/Const/Static members → Compile-time & Run-time Polymorphism → Operator & Function Overloading → Inheritance → Virtual Functions → Virtual Base Classes → Templates → File Handling (Sequential + Random Access).
+
+## 📸 Screenshots
+
+<p align="center">
+  <img src="assets/images/hero-banner.jpg" alt="Homepage screenshot" width="48%" />
+  <img src="assets/images/banner.jpg" alt="Banner" width="48%" />
+</p>
 
 ## 🚀 Live Website
 
